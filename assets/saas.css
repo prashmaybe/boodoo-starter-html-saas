@@ -46,6 +46,16 @@ html, body {
   width: 100% !important;
 }
 
+.flex-grow-1 {
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+}
+
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
   color: var(--saas-text) !important;
@@ -95,6 +105,29 @@ h1, h2, h3, h4, h5, h6,
   width: 18px;
   height: 18px;
   flex-shrink: 0;
+}
+
+#mobile-sidebar[hidden] {
+  display: none !important;
+}
+
+#mobile-sidebar {
+  background-color: var(--saas-sidebar-bg) !important;
+  color: var(--saas-sidebar-text) !important;
+}
+
+#mobile-sidebar .sidebar-link {
+  color: var(--saas-sidebar-text) !important;
+  text-decoration: none;
+}
+
+#mobile-sidebar .sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+#mobile-sidebar .sidebar-link.active {
+  background-color: var(--boodoo-primary, #3b82f6);
+  color: #ffffff !important;
 }
 
 .sidebar a,

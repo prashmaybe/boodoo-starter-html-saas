@@ -1,13 +1,16 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Workspace Onboarding — BooDoo SaaS</title>
   <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
+  <link rel="stylesheet" href="./assets/saas.css">
 </head>
+
 <body class="bg-body">
-  <header class="navbar border-bottom px-4 py-3">
+  <header class="navbar border-bottom px-2 py-1">
     <div class="container d-flex align-items-center justify-content-between">
       <a href="./index.html" class="fw-bold fs-4 text-decoration-none">BooDoo SaaS</a>
       <nav class="d-flex align-items-center gap-3" aria-label="Primary">
@@ -18,7 +21,20 @@
       </nav>
     </div>
   </header>
-  <main class="container py-5 d-flex justify-content-center"><div class="card p-4 w-100 saas-max-w-sm"><h1 class="h4 fw-bold mb-3">Workspace Setup</h1><form action="./app/index.html" class="d-flex flex-column gap-3"><div><label for="ob-ws" class="form-label">Workspace Name</label><input id="ob-ws" name="workspace" type="text" class="form-control" value="Acme Corp" required></div><div><label for="ob-inv" class="form-label">Invite Teammates</label><input id="ob-inv" name="invites" type="text" class="form-control" placeholder="bhavna@acme.io"></div><button type="submit" class="btn btn-primary w-100">Finish Setup</button></form></div></main>
+  <main class="container py-5 d-flex justify-content-center">
+    <div class="card p-4 w-100 saas-max-w-sm">
+      <h1 class="h4 fw-bold mb-3">Workspace Setup</h1>
+      <form action="./app/index.html" class="d-flex flex-column gap-3">
+        <div><label for="ob-ws" class="form-label">Workspace Name</label><input id="ob-ws" name="workspace" type="text"
+            class="form-control" value="Acme Corp" required></div>
+        <div><label for="ob-inv" class="form-label">Invite Teammates</label><input id="ob-inv" name="invites"
+            type="text" class="form-control" placeholder="bhavna@acme.io"></div><button type="submit"
+          class="btn btn-primary w-100">Finish Setup</button>
+      </form>
+    </div>
+  </main>
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
+  <script type="module" src="./assets/saas.js"></script>
 </body>
+
 </html>

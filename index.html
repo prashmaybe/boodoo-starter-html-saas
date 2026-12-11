@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,8 +8,9 @@
   <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
   <link rel="stylesheet" href="./assets/saas.css">
 </head>
+
 <body class="bg-body">
-  <header class="navbar border-bottom px-4 py-3">
+  <header class="navbar border-bottom px-2 py-1">
     <div class="container d-flex align-items-center justify-content-between">
       <a href="./index.html" class="fw-bold fs-4 text-decoration-none">BooDoo SaaS</a>
       <nav class="d-flex align-items-center gap-3" aria-label="Primary">
@@ -21,19 +23,83 @@
     </div>
   </header>
 
-  <main class="container py-5 text-center">
-    <span class="badge bg-primary mb-3">v1.4.2 HTML SaaS Starter</span>
-    <h1 class="display-4 fw-bold mb-3">Ship your SaaS product with pure HTML &amp; BooDoo</h1>
-    <p class="lead text-body-secondary mx-auto mb-4" style="max-width: 640px;">
-      Zero build step required. Includes marketing pages, auth, dashboard, usage meters, API key fields, and notification center.
-    </p>
-    <div class="d-flex justify-content-center gap-3">
-      <a href="./app/index.html" class="btn btn-primary btn-lg">Open Dashboard</a>
-      <a href="./pricing.html" class="btn btn-outline-secondary btn-lg">View Pricing</a>
-    </div>
+  <main class="container py-5">
+    <section class="text-center py-4 mb-5">
+      <span class="badge bg-primary mb-3">v1.4.2 HTML SaaS Starter</span>
+      <h1 class="display-4 fw-bold mb-3">Ship your SaaS product with pure HTML &amp; BooDoo</h1>
+      <p class="lead text-body-secondary mx-auto mb-4" style="max-width: 640px;">
+        Zero build step required. Includes marketing pages, authentication flows, dashboard, usage meters, API key
+        management, team roles, billing, and audit logs.
+      </p>
+      <div class="d-flex justify-content-center gap-3 mb-5">
+        <a href="./app/index.html" class="btn btn-primary btn-lg">Open Dashboard</a>
+        <a href="./pricing.html" class="btn btn-outline-secondary btn-lg">View Pricing</a>
+      </div>
+      <div class="row g-3 justify-content-center text-center border-top border-bottom py-4">
+        <div class="col-6 col-md-3">
+          <div class="h3 fw-bold mb-0">99.99%</div>
+          <p class="text-body-secondary small mb-0">Uptime SLA</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="h3 fw-bold mb-0">&lt; 50ms</div>
+          <p class="text-body-secondary small mb-0">Global Edge Latency</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="h3 fw-bold mb-0">18 Pages</div>
+          <p class="text-body-secondary small mb-0">Production-Ready</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="h3 fw-bold mb-0">0 KB</div>
+          <p class="text-body-secondary small mb-0">Build Overhead</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="text-center mb-4">
+        <h2 class="h3 fw-bold">Everything you need to launch</h2>
+        <p class="text-body-secondary">Built with semantic HTML5 and BooDoo utility &amp; component primitives.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3 class="h5 fw-semibold mb-2">Usage &amp; Quota Meters</h3>
+            <p class="text-body-secondary small mb-0">Track API requests, storage, and active seats with real-time
+              progress indicators.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3 class="h5 fw-semibold mb-2">API Key Management</h3>
+            <p class="text-body-secondary small mb-0">Reveal, copy, and rotate production and staging API keys with
+              built-in feedback.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 h-100">
+            <h3 class="h5 fw-semibold mb-2">Team &amp; Audit Logs</h3>
+            <p class="text-body-secondary small mb-0">Manage workspace members, roles, billing invoices, and security
+              audit trails.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="border-top py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <span class="text-body-secondary small">&copy; 2026 BooDoo SaaS. All rights reserved.</span>
+      <div class="d-flex gap-3 small">
+        <a href="./pricing.html" class="text-decoration-none text-body-secondary">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body-secondary">Changelog</a>
+        <a href="./login.html" class="text-decoration-none text-body-secondary">Sign In</a>
+        <a href="./app/index.html" class="text-decoration-none text-body-secondary">Dashboard</a>
+      </div>
+    </div>
+  </footer>
 
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
   <script type="module" src="./assets/saas.js"></script>
 </body>
+
 </html>

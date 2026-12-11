@@ -1,0 +1,13 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/audit-log", "destination": "/app/audit-log.html" },
+    { "source": "/billing", "destination": "/app/billing.html" },
+    { "source": "/project-detail", "destination": "/app/project-detail.html" },
+    { "source": "/projects", "destination": "/app/projects.html" },
+    { "source": "/settings-notifications", "destination": "/app/settings-notifications.html" },
+    { "source": "/settings-profile", "destination": "/app/settings-profile.html" },
+    { "source": "/settings-security", "destination": "/app/settings-security.html" },
+    { "source": "/team", "destination": "/app/team.html" }
+  ]
+}

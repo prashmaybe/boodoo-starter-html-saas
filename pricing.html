@@ -1,16 +1,25 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pricing — BooDoo SaaS</title>
   <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
+  <link rel="stylesheet" href="./assets/saas.css">
 </head>
+
 <body class="bg-body">
-  <header class="navbar border-bottom px-4 py-3">
+  <header class="navbar border-bottom px-2 py-1">
     <div class="container d-flex align-items-center justify-content-between">
       <a href="./index.html" class="fw-bold fs-4 text-decoration-none">BooDoo SaaS</a>
-      <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
+      <nav class="d-flex align-items-center gap-3" aria-label="Primary">
+        <a href="./pricing.html" class="text-decoration-none text-body">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
+        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+        <a href="./login.html" class="btn btn-outline-primary btn-sm">Sign In</a>
+        <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
+      </nav>
     </div>
   </header>
   <main class="container py-5">
@@ -18,30 +27,48 @@
     <div class="row g-4">
       <div class="col-md-4">
         <div class="pricing-card">
-          <div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Starter</h2><p class="text-body-secondary small mb-0">For solo founders</p></div>
+          <div class="pricing-card__header">
+            <h2 class="h5 fw-bold mb-1">Starter</h2>
+            <p class="text-body-secondary small mb-0">For solo founders</p>
+          </div>
           <div class="pricing-card__price"><span>$0</span><span class="pricing-card__period">/month</span></div>
-          <ul class="pricing-card__features"><li><span>✓</span><span>Up to 3 projects</span></li></ul>
+          <ul class="pricing-card__features">
+            <li><span>✓</span><span>Up to 3 projects</span></li>
+          </ul>
           <a href="./login.html" class="btn btn-outline-primary w-100">Get Started</a>
         </div>
       </div>
       <div class="col-md-4">
         <div class="pricing-card pricing-card--popular">
           <span class="badge bg-primary pricing-card__badge">Popular</span>
-          <div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Pro</h2><p class="text-body-secondary small mb-0">For growing teams</p></div>
+          <div class="pricing-card__header">
+            <h2 class="h5 fw-bold mb-1">Pro</h2>
+            <p class="text-body-secondary small mb-0">For growing teams</p>
+          </div>
           <div class="pricing-card__price"><span>$49</span><span class="pricing-card__period">/month</span></div>
-          <ul class="pricing-card__features"><li><span>✓</span><span>Unlimited projects</span></li></ul>
+          <ul class="pricing-card__features">
+            <li><span>✓</span><span>Unlimited projects</span></li>
+          </ul>
           <a href="./login.html" class="btn btn-primary w-100">Upgrade to Pro</a>
         </div>
       </div>
       <div class="col-md-4">
         <div class="pricing-card">
-          <div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Enterprise</h2><p class="text-body-secondary small mb-0">Custom scale</p></div>
+          <div class="pricing-card__header">
+            <h2 class="h5 fw-bold mb-1">Enterprise</h2>
+            <p class="text-body-secondary small mb-0">Custom scale</p>
+          </div>
           <div class="pricing-card__price"><span>$199</span><span class="pricing-card__period">/month</span></div>
-          <ul class="pricing-card__features"><li><span>✓</span><span>Custom SAML SSO</span></li></ul>
+          <ul class="pricing-card__features">
+            <li><span>✓</span><span>Custom SAML SSO</span></li>
+          </ul>
           <a href="./login.html" class="btn btn-outline-primary w-100">Contact Sales</a>
         </div>
       </div>
     </div>
   </main>
+  <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
+  <script type="module" src="./assets/saas.js"></script>
 </body>
+
 </html>
