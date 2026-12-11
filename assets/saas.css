@@ -26,6 +26,11 @@
   --saas-sidebar-bg: #020617;
   --saas-sidebar-text: #f8fafc;
   --saas-sidebar-muted: #94a3b8;
+  color-scheme: dark;
+}
+
+[data-boodoo-theme="light"] {
+  color-scheme: light;
 }
 
 html, body {
@@ -60,9 +65,36 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .sidebar {
+  width: 250px;
+  flex-shrink: 0;
   background-color: var(--saas-sidebar-bg) !important;
   color: var(--saas-sidebar-text) !important;
   border-color: var(--saas-border) !important;
+  transition: width 0.2s ease;
+}
+
+.sidebar.sidebar--collapsed {
+  width: 72px !important;
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+}
+
+.sidebar.sidebar--collapsed .sidebar__label,
+.sidebar.sidebar--collapsed .sidebar__brand-text,
+.sidebar.sidebar--collapsed .sidebar__badge {
+  display: none !important;
+}
+
+.sidebar.sidebar--collapsed .nav-link {
+  justify-content: center;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+}
+
+.sidebar__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 .sidebar a,
@@ -86,6 +118,29 @@ h1, h2, h3, h4, h5, h6,
   border-radius: 0.75rem;
   min-height: auto !important;
   height: auto !important;
+}
+
+.table {
+  color: var(--saas-text) !important;
+  border-color: var(--saas-border) !important;
+}
+
+.table > :not(caption) > * > * {
+  background-color: transparent !important;
+  color: var(--saas-text) !important;
+  border-bottom-color: var(--saas-border) !important;
+}
+
+.form-control,
+.form-select {
+  background-color: var(--saas-surface-muted) !important;
+  color: var(--saas-text) !important;
+  border-color: var(--saas-border) !important;
+}
+
+.bg-body {
+  background-color: var(--saas-bg) !important;
+  color: var(--saas-text) !important;
 }
 
 .usage-meter__header {
@@ -181,4 +236,24 @@ h1, h2, h3, h4, h5, h6,
   font-size: 0.875rem;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
   z-index: 2000;
+}
+
+.saas-meta {
+  font-size: 0.75rem;
+}
+
+.saas-z-dropdown {
+  z-index: 1050;
+}
+
+.saas-max-w-sm {
+  max-width: 440px;
+}
+
+.saas-max-w-md {
+  max-width: 640px;
+}
+
+.saas-max-w-lg {
+  max-width: 760px;
 }

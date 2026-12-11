@@ -9,27 +9,29 @@
 </head>
 <body class="bg-body">
   <div class="d-flex min-vh-100">
-    <aside class="sidebar border-end p-3 d-none d-lg-flex flex-column" style="width: 250px; flex-shrink: 0;">
+    <aside class="sidebar border-end p-3 d-none d-lg-flex flex-column" >
       <div class="d-flex align-items-center justify-content-between mb-4">
-        <a href="../index.html" class="fw-bold fs-5 text-decoration-none">BooDoo SaaS</a>
-        <span class="badge bg-primary">Pro</span>
+        <a href="../index.html" class="fw-bold fs-5 text-decoration-none sidebar__brand-text" title="BooDoo SaaS Home">BooDoo SaaS</a><span class="badge bg-primary sidebar__badge">Pro</span>
       </div>
       <nav class="nav flex-column gap-1 flex-grow-1" aria-label="App navigation">
-        <a href="./index.html" class="nav-link active fw-semibold rounded px-3 py-2">Dashboard</a>
-        <a href="./projects.html" class="nav-link rounded px-3 py-2">Projects</a>
-        <a href="./team.html" class="nav-link rounded px-3 py-2">Team</a>
-        <a href="./billing.html" class="nav-link rounded px-3 py-2">Billing</a>
-        <a href="./audit-log.html" class="nav-link rounded px-3 py-2">Audit Log</a>
-        <a href="./settings-profile.html" class="nav-link rounded px-3 py-2">Settings</a>
-        <a href="../login.html" class="nav-link rounded px-3 py-2 mt-auto">Sign Out</a>
+        <a href="./index.html" class="nav-link active fw-semibold rounded px-3 py-2 d-flex align-items-center gap-2" title="Dashboard"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span class="sidebar__label">Dashboard</span></a>
+        <a href="./projects.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Projects"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span class="sidebar__label">Projects</span></a>
+        <a href="./team.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Team"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span class="sidebar__label">Team</span></a>
+        <a href="./billing.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Billing"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg><span class="sidebar__label">Billing</span></a>
+        <a href="./audit-log.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Audit Log"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span class="sidebar__label">Audit Log</span></a>
+        <a href="./settings-profile.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Settings"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span class="sidebar__label">Settings</span></a>
+        <a href="../login.html" class="nav-link rounded px-3 py-2 mt-auto d-flex align-items-center gap-2" title="Sign Out"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span class="sidebar__label">Sign Out</span></a>
       </nav>
     </aside>
 
     <div class="flex-grow-1 d-flex flex-column min-w-0">
       <header class="navbar border-bottom px-4 py-2 d-flex align-items-center justify-content-between">
-        <span class="text-body-secondary small">Workspace: Acme Corp</span>
         <div class="d-flex align-items-center gap-2">
-          <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+          <button type="button" class="btn btn-outline-secondary btn-sm d-lg-none" data-saas-mobile-nav-toggle aria-expanded="false" aria-controls="mobile-sidebar">Menu</button>
+          <div class="d-flex align-items-center gap-2"><button type="button" class="btn btn-outline-secondary btn-sm d-none d-lg-inline-flex align-items-center gap-1" data-saas-sidebar-toggle title="Collapse sidebar" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg></button><button type="button" class="btn btn-outline-secondary btn-sm d-lg-none d-inline-flex align-items-center gap-1" data-saas-mobile-nav-toggle title="Toggle navigation" aria-expanded="false" aria-controls="mobile-sidebar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><span>Menu</span></button><span class="text-body-secondary small">Workspace: Acme Corp</span></div>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" class="btn btn-outline-secondary btn-sm d-inline-flex align-items-center gap-1" data-saas-theme-toggle title="Switch theme"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span class="saas-theme-label">Dark Mode</span></button>
           <div class="notification-center" data-boodoo="notification-center">
           <button type="button" class="btn btn-outline-secondary btn-sm notification-center__trigger">
             <span>Alerts</span>
@@ -47,15 +49,42 @@
                   <span class="text-body-secondary" style="font-size: 0.75rem;">1h ago</span>
                 </div>
               </li>
+              <li class="notification-center__item notification-center__item--unread">
+                <div>
+                  <p class="mb-1 small">New team member Maya Lin joined Acme Corp</p>
+                  <span class="text-body-secondary" style="font-size: 0.75rem;">3h ago</span>
+                </div>
+              </li>
             </ul>
           </div>
         </div>
         </div>
       </header>
 
+      <nav id="mobile-sidebar" class="d-lg-none border-bottom p-3 bg-body" hidden aria-label="Mobile navigation">
+        <div class="d-flex flex-column gap-1">
+          <a href="./index.html" class="nav-link active fw-semibold rounded px-3 py-2 d-flex align-items-center gap-2" title="Dashboard"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span class="sidebar__label">Dashboard</span></a>
+          <a href="./projects.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Projects"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span class="sidebar__label">Projects</span></a>
+          <a href="./team.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Team"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span class="sidebar__label">Team</span></a>
+          <a href="./billing.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Billing"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg><span class="sidebar__label">Billing</span></a>
+          <a href="./audit-log.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Audit Log"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span class="sidebar__label">Audit Log</span></a>
+          <a href="./settings-profile.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Settings"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span class="sidebar__label">Settings</span></a>
+          <a href="../login.html" class="nav-link rounded px-3 py-2 d-flex align-items-center gap-2" title="Sign Out"><svg class="sidebar__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span class="sidebar__label">Sign Out</span></a>
+        </div>
+      </nav>
+
       <main class="p-4">
         <div class="container-fluid d-flex flex-column gap-4">
-          <h1 class="h3 fw-bold mb-0">Dashboard</h1>
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <div>
+              <h1 class="h3 fw-bold mb-1">Dashboard</h1>
+              <p class="text-body-secondary small mb-0">Welcome back — here is an overview of your workspace.</p>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <a href="./team.html" class="btn btn-outline-secondary btn-sm">Invite Member</a>
+              <a href="./projects.html" class="btn btn-primary btn-sm">+ New Project</a>
+            </div>
+          </div>
           <div class="row g-3">
             <div class="col-sm-6 col-xl-3"><div class="card p-3"><p class="text-body-secondary small mb-1">Monthly Recurring Revenue</p><div class="d-flex align-items-baseline justify-content-between"><span class="h4 fw-bold mb-0">$24,850</span><span class="badge bg-success">+14.2%</span></div></div></div>
             <div class="col-sm-6 col-xl-3"><div class="card p-3"><p class="text-body-secondary small mb-1">Active Users</p><div class="d-flex align-items-baseline justify-content-between"><span class="h4 fw-bold mb-0">1,420</span><span class="badge bg-success">+8.1%</span></div></div></div>
@@ -69,7 +98,10 @@
           <div class="row g-4">
             <div class="col-lg-6">
               <div class="card p-4">
-                <h2 class="h5 fw-semibold mb-3">Workspace Quotas</h2>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h2 class="h5 fw-semibold mb-0">Workspace Quotas</h2>
+                  <a href="./billing.html" class="small text-decoration-none">Manage Plan</a>
+                </div>
                 <div class="usage-meter mb-3" data-boodoo="usage-meter" data-boodoo-used="85" data-boodoo-limit="100">
                   <div class="usage-meter__header">
                     <span>API Requests</span>
@@ -77,11 +109,28 @@
                   </div>
                   <div class="usage-meter__bar"><div class="usage-meter__fill"></div></div>
                 </div>
+                <div class="usage-meter mb-3" data-boodoo="usage-meter" data-boodoo-used="14.2" data-boodoo-limit="50">
+                  <div class="usage-meter__header">
+                    <span>Storage</span>
+                    <span>14.2 GB / 50 GB</span>
+                  </div>
+                  <div class="usage-meter__bar"><div class="usage-meter__fill"></div></div>
+                </div>
+                <div class="usage-meter" data-boodoo="usage-meter" data-boodoo-used="8" data-boodoo-limit="15">
+                  <div class="usage-meter__header">
+                    <span>Team Seats</span>
+                    <span>8 / 15 seats</span>
+                  </div>
+                  <div class="usage-meter__bar"><div class="usage-meter__fill"></div></div>
+                </div>
               </div>
             </div>
             <div class="col-lg-6">
-              <div class="card p-4">
-                <h2 class="h5 fw-semibold mb-3">Production API Key</h2>
+              <div class="card p-4 h-100">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h2 class="h5 fw-semibold mb-0">Production API Key</h2>
+                  <a href="./settings-security.html" class="small text-decoration-none">Security Settings</a>
+                </div>
                 <form class="api-key-field" data-boodoo="api-key-field" data-boodoo-value="bd_live_9f8e7d6c5b4a3210" onsubmit="return false;">
                   <label for="html-api-key" class="visually-hidden">API Key</label>
                   <input id="html-api-key" name="apiKey" type="password" class="api-key-field__input" readonly value="bd_live_9f8e7d6c5b4a3210">
@@ -90,6 +139,80 @@
                     <button type="button" class="btn btn-sm btn-primary" data-boodoo-copy>Copy</button>
                   </div>
                 </form>
+                <p class="text-body-secondary small mb-0 mt-3">Use this key to authenticate server-side requests to the BooDoo API.</p>
+              </div>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="card p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h2 class="h5 fw-semibold mb-0">Recent Projects</h2>
+                  <a href="./projects.html" class="small text-decoration-none">View all</a>
+                </div>
+                <div class="table-responsive">
+                  <table class="table align-middle mb-0">
+                    <thead>
+                      <tr>
+                        <th><span class="small text-body-secondary">Project</span></th>
+                        <th><span class="small text-body-secondary">Status</span></th>
+                        <th><span class="small text-body-secondary">Environment</span></th>
+                        <th><span class="small text-body-secondary">Updated</span></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><a href="./project-detail.html" class="fw-semibold text-decoration-none">Customer Portal</a></td>
+                        <td><span class="badge bg-success">Healthy</span></td>
+                        <td><span class="small text-body-secondary">Production</span></td>
+                        <td><span class="small text-body-secondary">2h ago</span></td>
+                      </tr>
+                      <tr>
+                        <td><a href="./project-detail.html" class="fw-semibold text-decoration-none">Billing Webhook</a></td>
+                        <td><span class="badge bg-success">Healthy</span></td>
+                        <td><span class="small text-body-secondary">Production</span></td>
+                        <td><span class="small text-body-secondary">5h ago</span></td>
+                      </tr>
+                      <tr>
+                        <td><a href="./project-detail.html" class="fw-semibold text-decoration-none">Analytics Worker</a></td>
+                        <td><span class="badge bg-warning text-dark">Degraded</span></td>
+                        <td><span class="small text-body-secondary">Staging</span></td>
+                        <td><span class="small text-body-secondary">1d ago</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="card p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h2 class="h5 fw-semibold mb-0">Recent Activity</h2>
+                  <a href="./audit-log.html" class="small text-decoration-none">View audit log</a>
+                </div>
+                <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                  <li class="d-flex justify-content-between align-items-start gap-2">
+                    <div>
+                      <p class="mb-0 small fw-semibold">Deployed Customer Portal v2.4.1</p>
+                      <span class="text-body-secondary" style="font-size: 0.75rem;">by Alex Rivera</span>
+                    </div>
+                    <span class="text-body-secondary" style="font-size: 0.75rem;">2h ago</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-start gap-2">
+                    <div>
+                      <p class="mb-0 small fw-semibold">Invited Maya Lin as Developer</p>
+                      <span class="text-body-secondary" style="font-size: 0.75rem;">by Sarah Chen</span>
+                    </div>
+                    <span class="text-body-secondary" style="font-size: 0.75rem;">3h ago</span>
+                  </li>
+                  <li class="d-flex justify-content-between align-items-start gap-2">
+                    <div>
+                      <p class="mb-0 small fw-semibold">Rotated Staging API Key</p>
+                      <span class="text-body-secondary" style="font-size: 0.75rem;">by Alex Rivera</span>
+                    </div>
+                    <span class="text-body-secondary" style="font-size: 0.75rem;">1d ago</span>
+                  </li>
+                </ul>
               </div>
             </div>
           </div>

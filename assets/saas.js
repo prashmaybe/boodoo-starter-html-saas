@@ -1,9 +1,11 @@
 // BooDoo SaaS Starter — Client-Side State & Interactions
 const THEME_KEY = 'boodoo_saas_theme';
+const SIDEBAR_KEY = 'boodoo_saas_sidebar_collapsed';
 
 export function initTheme() {
   const saved = localStorage.getItem(THEME_KEY) || 'light';
   document.documentElement.setAttribute('data-boodoo-theme', saved);
+  document.documentElement.setAttribute('data-bs-theme', saved);
   updateThemeButtons(saved);
 
   document.querySelectorAll('[data-saas-theme-toggle]').forEach((btn) => {
@@ -11,6 +13,7 @@ export function initTheme() {
       const current = document.documentElement.getAttribute('data-boodoo-theme') || 'light';
       const next = current === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-boodoo-theme', next);
+      document.documentElement.setAttribute('data-bs-theme', next);
       localStorage.setItem(THEME_KEY, next);
       updateThemeButtons(next);
     });
@@ -19,7 +22,15 @@ export function initTheme() {
 
 function updateThemeButtons(theme) {
   document.querySelectorAll('[data-saas-theme-toggle]').forEach((btn) => {
-    btn.textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+    const label = btn.querySelector('.saas-theme-label');
+    const text = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+    if (label) {
+      label.textContent = text;
+    } else {
+      btn.textContent = text;
+    }
+    btn.setAttribute('title', `Switch to ${text}`);
+    btn.setAttribute('aria-pressed', String(theme === 'dark'));
   });
 }
 
@@ -140,8 +151,40 @@ export function initCharts() {
   }
 }
 
+export function initMobileNav() {
+  document.querySelectorAll('[data-saas-mobile-nav-toggle]').forEach((btn) => {
+    const targetId = btn.getAttribute('aria-controls');
+    const nav = targetId ? document.getElementById(targetId) : null;
+    if (!nav) return;
+    btn.addEventListener('click', () => {
+      const isHidden = nav.hidden;
+      nav.hidden = !isHidden;
+      btn.setAttribute('aria-expanded', String(isHidden));
+    });
+  });
+}
+
+export function initSidebarCollapse() {
+  const sidebar = document.querySelector('.sidebar');
+  if (!sidebar) return;
+  const saved = localStorage.getItem(SIDEBAR_KEY) === 'true';
+  if (saved) sidebar.classList.add('sidebar--collapsed');
+
+  document.querySelectorAll('[data-saas-sidebar-toggle]').forEach((btn) => {
+    btn.setAttribute('aria-expanded', String(!saved));
+    btn.addEventListener('click', () => {
+      const collapsed = sidebar.classList.toggle('sidebar--collapsed');
+      localStorage.setItem(SIDEBAR_KEY, String(collapsed));
+      btn.setAttribute('aria-expanded', String(!collapsed));
+      btn.setAttribute('title', collapsed ? 'Expand sidebar' : 'Collapse sidebar');
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initSidebarCollapse();
+  initMobileNav();
   initUsageMeters();
   initApiKeyFields();
   initNotificationCenters();
