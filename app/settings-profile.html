@@ -12,7 +12,7 @@
 <body class="bg-body">
   <div class="d-flex min-vh-100">
     <aside class="sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column">
-      <div class="d-flex align-items-center justify-content-between mb-2">
+      <div class="d-flex align-items-center justify-content-between mb-2 px-0.5">
         <a href="../index.html" class="sidebar-brand fw-bold fs-5 text-decoration-none" title="BooDoo SaaS Home">BooDoo
           SaaS</a><span class="badge bg-primary sidebar__badge">Pro</span>
       </div>
@@ -109,13 +109,13 @@
               <ul class="notification-center__list">
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">API usage reached 85% of monthly quota</p>
+                    <p class="small mb-0">API usage reached 85% of monthly quota</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">1h ago</span>
                   </div>
                 </li>
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">New team member Maya Lin joined Acme Corp</p>
+                    <p class="small mb-0">New team member Maya Lin joined Acme Corp</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">3h ago</span>
                   </div>
                 </li>
@@ -181,14 +181,41 @@
       </nav>
       <main class="p-2">
         <div class="container-fluid">
-          <h1 class="fw-bold mb-2">Profile Settings</h1>
+          <div class="mb-2">
+            <h1 class="h3 fw-bold mb-1">Settings</h1>
+            <p class="text-body-secondary small mb-0">Manage your personal profile, security keys, and notification
+              preferences.</p>
+          </div>
+          <nav class="nav nav-tabs mb-2" aria-label="Settings navigation">
+            <a class="nav-link active" href="./settings-profile.html" aria-current="page">Profile</a>
+            <a class="nav-link" href="./settings-security.html">Security &amp; API Keys</a>
+            <a class="nav-link" href="./settings-notifications.html">Notifications</a>
+          </nav>
           <div class="card p-2">
-            <form class="d-flex flex-column gap-3">
-              <div><label for="pf-name" class="form-label">Full Name</label><input id="pf-name" name="fullName"
-                  type="text" class="form-control" value="Aarav Sharma"></div>
-              <div><label for="pf-email" class="form-label">Email</label><input id="pf-email" name="email" type="email"
-                  class="form-control" value="aarav@acme.io"></div><button type="submit"
-                class="btn btn-primary align-self-start">Save Changes</button>
+            <h2 class="fw-semibold mb-2">Profile Information</h2>
+            <form class="d-flex flex-column gap-2" style="max-width: 560px;">
+              <div>
+                <label for="pf-name" class="form-label">Full Name</label>
+                <input id="pf-name" name="fullName" type="text" class="form-control" value="Aarav Sharma" required>
+              </div>
+              <div>
+                <label for="pf-email" class="form-label">Work Email</label>
+                <input id="pf-email" name="email" type="email" class="form-control" value="aarav@acme.io" required>
+              </div>
+              <div>
+                <label for="pf-role" class="form-label">Role</label>
+                <input id="pf-role" name="role" type="text" class="form-control" value="Workspace Owner" readonly>
+              </div>
+              <div>
+                <label for="pf-timezone" class="form-label">Timezone</label>
+                <select id="pf-timezone" name="timezone" class="form-select">
+                  <option value="UTC">UTC (Coordinated Universal Time)</option>
+                  <option value="America/New_York">America/New_York (EST)</option>
+                  <option value="Asia/Kolkata" selected>Asia/Kolkata (IST)</option>
+                  <option value="Europe/London">Europe/London (GMT)</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary align-self-start">Save Changes</button>
             </form>
           </div>
         </div>

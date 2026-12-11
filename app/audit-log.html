@@ -12,7 +12,7 @@
 <body class="bg-body">
   <div class="d-flex min-vh-100">
     <aside class="sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column">
-      <div class="d-flex align-items-center justify-content-between mb-2">
+      <div class="d-flex align-items-center justify-content-between mb-2 px-0.5">
         <a href="../index.html" class="sidebar-brand fw-bold fs-5 text-decoration-none" title="BooDoo SaaS Home">BooDoo
           SaaS</a><span class="badge bg-primary sidebar__badge">Pro</span>
       </div>
@@ -111,13 +111,13 @@
               <ul class="notification-center__list">
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">API usage reached 85% of monthly quota</p>
+                    <p class="small mb-0">API usage reached 85% of monthly quota</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">1h ago</span>
                   </div>
                 </li>
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">New team member Maya Lin joined Acme Corp</p>
+                    <p class="small mb-0">New team member Maya Lin joined Acme Corp</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">3h ago</span>
                   </div>
                 </li>
@@ -183,7 +183,7 @@
       </nav>
       <main class="p-2">
         <div class="container-fluid">
-          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
             <div>
               <h1 class="fw-bold mb-1">Audit Log</h1>
               <p class="text-body-secondary small mb-0">Track security events, API key changes, and member activity
@@ -214,21 +214,21 @@
                   <tr>
                     <td class="fw-semibold">maya@acme.io</td>
                     <td><span class="badge bg-primary">member.invited</span></td>
-                    <td class="small">rohan@acme.io (Developer)</td>
+                    <td class="small mb-0">rohan@acme.io (Developer)</td>
                     <td class="text-body-secondary small">10.0.4.18</td>
                     <td class="text-body-secondary small">Today, 09:15 AM</td>
                   </tr>
                   <tr>
                     <td class="fw-semibold">aarav@acme.io</td>
                     <td><span class="badge bg-success">billing.plan_upgraded</span></td>
-                    <td class="small">Pro Plan ($49/mo)</td>
+                    <td class="small mb-0">Pro Plan ($49/mo)</td>
                     <td class="text-body-secondary small">192.168.1.42</td>
                     <td class="text-body-secondary small">Yesterday, 4:30 PM</td>
                   </tr>
                   <tr>
                     <td class="fw-semibold">system</td>
                     <td><span class="badge bg-warning text-dark">quota.threshold_85</span></td>
-                    <td class="small">API Requests (850k / 1M)</td>
+                    <td class="small mb-0">API Requests (850k / 1M)</td>
                     <td class="text-body-secondary small">&mdash;</td>
                     <td class="text-body-secondary small">Dec 09, 2026</td>
                   </tr>
@@ -241,6 +241,13 @@
                   </tr>
                 </tbody>
               </table>
+            </div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-1" data-saas-pagination
+              data-page-size="5">
+              <span class="text-body-secondary small" data-saas-pagination-info>Showing 1–5 of 5</span>
+              <nav aria-label="Audit log pagination">
+                <ul class="pagination pagination-sm mb-0"></ul>
+              </nav>
             </div>
           </div>
         </div>

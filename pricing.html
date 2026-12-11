@@ -23,50 +23,74 @@
     </div>
   </header>
   <main class="container py-5">
-    <h1 class="display-5 fw-bold text-center mb-5">Simple, transparent pricing</h1>
+    <div class="text-center mb-5">
+      <span class="badge bg-primary mb-2">Pricing</span>
+      <h1 class="display-5 fw-bold mb-2">Simple, transparent pricing</h1>
+      <p class="text-body-secondary mx-auto mb-0" style="max-width: 560px;">Start free and scale as your team grows. No hidden fees, cancel anytime.</p>
+    </div>
     <div class="row g-4">
       <div class="col-md-4">
-        <div class="pricing-card">
+        <div class="pricing-card h-100">
           <div class="pricing-card__header">
             <h2 class="fw-bold mb-1">Starter</h2>
-            <p class="text-body-secondary small mb-0">For solo founders</p>
+            <p class="text-body-secondary small mb-0">For solo founders &amp; side projects</p>
           </div>
           <div class="pricing-card__price"><span>$0</span><span class="pricing-card__period">/month</span></div>
           <ul class="pricing-card__features">
-            <li><span>✓</span><span>Up to 3 projects</span></li>
+            <li><span>&#10003;</span><span>Up to 3 projects</span></li>
+            <li><span>&#10003;</span><span>100,000 API requests / mo</span></li>
+            <li><span>&#10003;</span><span>1 team member</span></li>
+            <li><span>&#10003;</span><span>Community support</span></li>
           </ul>
-          <a href="./login.html" class="btn btn-outline-primary w-100">Get Started</a>
+          <a href="./signup.html" class="btn btn-outline-primary w-100">Get Started</a>
         </div>
       </div>
       <div class="col-md-4">
-        <div class="pricing-card pricing-card--popular">
+        <div class="pricing-card pricing-card--popular h-100">
           <span class="badge bg-primary pricing-card__badge">Popular</span>
           <div class="pricing-card__header">
             <h2 class="fw-bold mb-1">Pro</h2>
-            <p class="text-body-secondary small mb-0">For growing teams</p>
+            <p class="text-body-secondary small mb-0">For growing teams &amp; production apps</p>
           </div>
           <div class="pricing-card__price"><span>$49</span><span class="pricing-card__period">/month</span></div>
           <ul class="pricing-card__features">
-            <li><span>✓</span><span>Unlimited projects</span></li>
+            <li><span>&#10003;</span><span>Unlimited projects</span></li>
+            <li><span>&#10003;</span><span>1,000,000 API requests / mo</span></li>
+            <li><span>&#10003;</span><span>Up to 10 team members</span></li>
+            <li><span>&#10003;</span><span>Audit logs &amp; priority support</span></li>
           </ul>
-          <a href="./login.html" class="btn btn-primary w-100">Upgrade to Pro</a>
+          <a href="./signup.html" class="btn btn-primary w-100">Upgrade to Pro</a>
         </div>
       </div>
       <div class="col-md-4">
-        <div class="pricing-card">
+        <div class="pricing-card h-100">
           <div class="pricing-card__header">
             <h2 class="fw-bold mb-1">Enterprise</h2>
-            <p class="text-body-secondary small mb-0">Custom scale</p>
+            <p class="text-body-secondary small mb-0">For organizations at custom scale</p>
           </div>
           <div class="pricing-card__price"><span>$199</span><span class="pricing-card__period">/month</span></div>
           <ul class="pricing-card__features">
-            <li><span>✓</span><span>Custom SAML SSO</span></li>
+            <li><span>&#10003;</span><span>Unlimited projects &amp; seats</span></li>
+            <li><span>&#10003;</span><span>Custom API rate limits</span></li>
+            <li><span>&#10003;</span><span>SAML SSO &amp; SCIM provisioning</span></li>
+            <li><span>&#10003;</span><span>Dedicated SLA &amp; account manager</span></li>
           </ul>
           <a href="./login.html" class="btn btn-outline-primary w-100">Contact Sales</a>
         </div>
       </div>
     </div>
   </main>
+  <footer class="border-top py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <span class="text-body-secondary small">&copy; 2026 BooDoo SaaS. All rights reserved.</span>
+      <div class="d-flex gap-3 small">
+        <a href="./pricing.html" class="text-decoration-none text-body-secondary">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body-secondary">Changelog</a>
+        <a href="./login.html" class="text-decoration-none text-body-secondary">Sign In</a>
+        <a href="./app/index.html" class="text-decoration-none text-body-secondary">Dashboard</a>
+      </div>
+    </div>
+  </footer>
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
   <script type="module" src="./assets/saas.js"></script>
 </body>

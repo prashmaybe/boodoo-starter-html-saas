@@ -181,6 +181,68 @@ export function initSidebarCollapse() {
   });
 }
 
+function initTablePagination() {
+  document.querySelectorAll('[data-saas-pagination]').forEach((container) => {
+    const tableSelector = container.getAttribute('data-saas-pagination');
+    const table = tableSelector ? document.querySelector(tableSelector) : container.closest('.card')?.querySelector('table');
+    if (!table) return;
+
+    const tbody = table.querySelector('tbody');
+    const list = container.querySelector('.pagination');
+    const info = container.querySelector('[data-saas-pagination-info]');
+    if (!tbody || !list) return;
+
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    const pageSize = Math.max(1, parseInt(container.getAttribute('data-page-size') || '5', 10));
+    const total = rows.length;
+    const totalPages = Math.max(1, Math.ceil(total / pageSize));
+    let currentPage = 1;
+
+    function render() {
+      const start = (currentPage - 1) * pageSize;
+      const end = Math.min(start + pageSize, total);
+
+      rows.forEach((row, index) => {
+        row.hidden = index < start || index >= end;
+      });
+
+      if (info) {
+        info.textContent = total === 0 ? 'Showing 0 of 0' : `Showing ${start + 1}–${end} of ${total}`;
+      }
+
+      list.innerHTML = '';
+
+      const createItem = (label, page, disabled, active, ariaLabel) => {
+        const li = document.createElement('li');
+        li.className = `page-item${disabled ? ' disabled' : ''}${active ? ' active' : ''}`;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'page-link';
+        btn.textContent = label;
+        if (ariaLabel) btn.setAttribute('aria-label', ariaLabel);
+        if (active) btn.setAttribute('aria-current', 'page');
+        if (disabled) btn.disabled = true;
+        btn.addEventListener('click', () => {
+          if (!disabled && page !== currentPage) {
+            currentPage = page;
+            render();
+          }
+        });
+        li.appendChild(btn);
+        return li;
+      };
+
+      list.appendChild(createItem('Previous', currentPage - 1, currentPage === 1, false, 'Previous page'));
+      for (let p = 1; p <= totalPages; p += 1) {
+        list.appendChild(createItem(String(p), p, false, p === currentPage, `Page ${p}`));
+      }
+      list.appendChild(createItem('Next', currentPage + 1, currentPage === totalPages, false, 'Next page'));
+    }
+
+    render();
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initSidebarCollapse();
@@ -189,4 +251,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initApiKeyFields();
   initNotificationCenters();
   initCharts();
+  initTablePagination();
 });

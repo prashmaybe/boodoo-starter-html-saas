@@ -12,7 +12,7 @@
 <body class="bg-body">
   <div class="d-flex min-vh-100">
     <aside class="sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column">
-      <div class="d-flex align-items-center justify-content-between mb-2">
+      <div class="d-flex align-items-center justify-content-between mb-2 px-0.5">
         <a href="../index.html" class="sidebar-brand fw-bold fs-5 text-decoration-none" title="BooDoo SaaS Home">BooDoo
           SaaS</a><span class="badge bg-primary sidebar__badge">Pro</span>
       </div>
@@ -109,13 +109,13 @@
               <ul class="notification-center__list">
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">API usage reached 85% of monthly quota</p>
+                    <p class="small mb-0">API usage reached 85% of monthly quota</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">1h ago</span>
                   </div>
                 </li>
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">New team member Maya Lin joined Acme Corp</p>
+                    <p class="small mb-0">New team member Maya Lin joined Acme Corp</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">3h ago</span>
                   </div>
                 </li>
@@ -181,14 +181,36 @@
       </nav>
       <main class="p-2">
         <div class="container-fluid">
-          <h1 class="fw-bold mb-2">Notification Preferences</h1>
-          <div class="card p-2 d-flex flex-column gap-3">
-            <div class="form-check form-switch"><input id="nt-bill" name="billing" type="checkbox"
-                class="form-check-input" checked><label for="nt-bill" class="form-check-label">Billing &amp; invoice
-                alerts</label></div>
-            <div class="form-check form-switch"><input id="nt-sec" name="security" type="checkbox"
-                class="form-check-input" checked><label for="nt-sec" class="form-check-label">Security &amp; API key
-                activity</label></div>
+          <div class="mb-2">
+            <h1 class="h3 fw-bold mb-1">Settings</h1>
+            <p class="text-body-secondary small mb-0">Manage your personal profile, security keys, and notification
+              preferences.</p>
+          </div>
+          <nav class="nav nav-tabs mb-2" aria-label="Settings navigation">
+            <a class="nav-link" href="./settings-profile.html">Profile</a>
+            <a class="nav-link" href="./settings-security.html">Security &amp; API Keys</a>
+            <a class="nav-link active" href="./settings-notifications.html" aria-current="page">Notifications</a>
+          </nav>
+          <div class="card p-2">
+            <h2 class="fw-semibold mb-2">Email &amp; Workspace Alerts</h2>
+            <div class="d-flex flex-column gap-2">
+              <div class="form-check form-switch">
+                <input id="nt-bill" name="billing" type="checkbox" class="form-check-input" checked>
+                <label for="nt-bill" class="form-check-label">Billing &amp; invoice alerts</label>
+              </div>
+              <div class="form-check form-switch">
+                <input id="nt-sec" name="security" type="checkbox" class="form-check-input" checked>
+                <label for="nt-sec" class="form-check-label">Security &amp; API key activity</label>
+              </div>
+              <div class="form-check form-switch">
+                <input id="nt-deploy" name="deployments" type="checkbox" class="form-check-input" checked>
+                <label for="nt-deploy" class="form-check-label">Project deployment status</label>
+              </div>
+              <div class="form-check form-switch">
+                <input id="nt-digest" name="digest" type="checkbox" class="form-check-input">
+                <label for="nt-digest" class="form-check-label">Weekly usage summary digest</label>
+              </div>
+            </div>
           </div>
         </div>
       </main>

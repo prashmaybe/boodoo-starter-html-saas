@@ -12,7 +12,7 @@
 <body class="bg-body">
   <div class="d-flex min-vh-100">
     <aside class="sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column">
-      <div class="d-flex align-items-center justify-content-between mb-2">
+      <div class="d-flex align-items-center justify-content-between mb-2 px-0.5">
         <a href="../index.html" class="sidebar-brand fw-bold fs-5 text-decoration-none" title="BooDoo SaaS Home">BooDoo
           SaaS</a><span class="badge bg-primary sidebar__badge">Pro</span>
       </div>
@@ -111,13 +111,13 @@
               <ul class="notification-center__list">
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">API usage reached 85% of monthly quota</p>
+                    <p class="small mb-0">API usage reached 85% of monthly quota</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">1h ago</span>
                   </div>
                 </li>
                 <li class="notification-center__item notification-center__item--unread">
                   <div>
-                    <p class="mb-1 small">New team member Maya Lin joined Acme Corp</p>
+                    <p class="small mb-0">New team member Maya Lin joined Acme Corp</p>
                     <span class="text-body-secondary" style="font-size: 0.75rem;">3h ago</span>
                   </div>
                 </li>
@@ -183,10 +183,147 @@
       </nav>
       <main class="p-2">
         <div class="container-fluid">
-          <h1 class="fw-bold mb-2">Billing &amp; Subscription</h1>
-          <div class="card p-2 mb-4">
-            <h2 class="fw-bold mb-1">Pro Plan</h2>
-            <p class="text-body-secondary mb-0">$49/month • Renews Jan 01, 2027</p>
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+            <div>
+              <h1 class="h3 fw-bold mb-1">Billing &amp; Subscription</h1>
+              <p class="text-body-secondary small mb-0">Manage your plan, payment method, usage quotas, and invoices.
+              </p>
+            </div>
+            <a href="../pricing.html" class="btn btn-outline-primary btn-sm">Compare Plans</a>
+          </div>
+
+          <div class="row g-4 mb-4">
+            <div class="col-lg-6">
+              <div class="card p-3">
+                <div class="d-flex justify-content-between align-items-start mb-1">
+                  <div>
+                    <span class="badge bg-success mb-2">Active</span>
+                    <h2 class="fw-bold mb-1">Pro Plan</h2>
+                    <p class="text-body-secondary small mb-0">$49/month &bull; Renews Jan 01, 2027</p>
+                  </div>
+                  <span class="h4 fw-bold mb-0">$49<span class="text-body-secondary small fw-normal">/mo</span></span>
+                </div>
+                <p class="text-body-secondary small mb-3">Includes unlimited projects, 1M monthly API requests, up to 10
+                  team seats, and audit logs.</p>
+                <div class="d-flex gap-1 mt-auto">
+                  <a href="../pricing.html" class="btn btn-primary btn-sm">Upgrade Plan</a>
+                  <button type="button" class="btn btn-outline-secondary btn-sm">Cancel Subscription</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="card p-3">
+                <h2 class="fw-bold mb-2">Payment Method</h2>
+                <div class="d-flex justify-content-between align-items-center p-2 border rounded mb-1">
+                  <div>
+                    <p class="fw-semibold mb-0">Visa ending in 4242</p>
+                    <span class="text-body-secondary small">Expires 08/2028 &bull; Default</span>
+                  </div>
+                  <span class="badge bg-secondary">Primary</span>
+                </div>
+                <p class="text-body-secondary small mb-1">Billing email: <span
+                    class="fw-semibold">billing@acme.io</span></p>
+                <div class="d-flex gap-1   mt-auto">
+                  <button type="button" class="btn btn-outline-primary btn-sm">Update Card</button>
+                  <button type="button" class="btn btn-outline-secondary btn-sm">Edit Billing Email</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card p-2 mb-2">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <h2 class="h5 fw-bold mb-0">Current Cycle Usage</h2>
+              <span class="text-body-secondary small">Resets Jan 01, 2027</span>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="p-1 border rounded">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="fw-semibold small">API Requests</span>
+                    <span class="badge bg-warning text-dark">85%</span>
+                  </div>
+                  <div class="progress mb-2" style="height: 8px;">
+                    <div class="progress-bar bg-warning" role="progressbar" style="width: 85%;" aria-valuenow="85"
+                      aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <p class="text-body-secondary small mb-0">850,000 / 1,000,000 requests</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-1 border rounded">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="fw-semibold small">Storage</span>
+                    <span class="badge bg-primary">42%</span>
+                  </div>
+                  <div class="progress mb-2" style="height: 8px;">
+                    <div class="progress-bar bg-primary" role="progressbar" style="width: 42%;" aria-valuenow="42"
+                      aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <p class="text-body-secondary small mb-0">42 GB / 100 GB used</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-1 border rounded">
+                  <div class="d-flex justify-content-between align-items-center mb-1">
+                    <span class="fw-semibold small">Team Seats</span>
+                    <span class="badge bg-success">40%</span>
+                  </div>
+                  <div class="progress mb-2" style="height: 8px;">
+                    <div class="progress-bar bg-success" role="progressbar" style="width: 40%;" aria-valuenow="40"
+                      aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <p class="text-body-secondary small mb-0">4 / 10 seats occupied</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card p-3">
+            <h2 class="fw-bold mb-2">Invoice History</h2>
+            <div class="table-responsive">
+              <table class="table align-middle mb-0">
+                <thead>
+                  <tr>
+                    <th>Invoice</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Receipt</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="font-monospace small">INV-2026-012</td>
+                    <td class="text-body-secondary small">Dec 01, 2026</td>
+                    <td class="fw-semibold">$49.00</td>
+                    <td><span class="badge bg-success">Paid</span></td>
+                    <td><a href="#invoice-12" class="small text-decoration-none">Download PDF</a></td>
+                  </tr>
+                  <tr>
+                    <td class="font-monospace small">INV-2026-011</td>
+                    <td class="text-body-secondary small">Nov 01, 2026</td>
+                    <td class="fw-semibold">$49.00</td>
+                    <td><span class="badge bg-success">Paid</span></td>
+                    <td><a href="#invoice-11" class="small text-decoration-none">Download PDF</a></td>
+                  </tr>
+                  <tr>
+                    <td class="font-monospace small">INV-2026-010</td>
+                    <td class="text-body-secondary small">Oct 01, 2026</td>
+                    <td class="fw-semibold">$49.00</td>
+                    <td><span class="badge bg-success">Paid</span></td>
+                    <td><a href="#invoice-10" class="small text-decoration-none">Download PDF</a></td>
+                  </tr>
+                  <tr>
+                    <td class="font-monospace small">INV-2026-009</td>
+                    <td class="text-body-secondary small">Sep 01, 2026</td>
+                    <td class="fw-semibold">$49.00</td>
+                    <td><span class="badge bg-success">Paid</span></td>
+                    <td><a href="#invoice-09" class="small text-decoration-none">Download PDF</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </main>
