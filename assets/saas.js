@@ -168,12 +168,12 @@ export function initSidebarCollapse() {
   const sidebar = document.querySelector('.sidebar');
   if (!sidebar) return;
   const saved = localStorage.getItem(SIDEBAR_KEY) === 'true';
-  if (saved) sidebar.classList.add('sidebar--collapsed');
+  if (saved) sidebar.classList.add('sidebar-collapsed');
 
   document.querySelectorAll('[data-saas-sidebar-toggle]').forEach((btn) => {
     btn.setAttribute('aria-expanded', String(!saved));
     btn.addEventListener('click', () => {
-      const collapsed = sidebar.classList.toggle('sidebar--collapsed');
+      const collapsed = sidebar.classList.toggle('sidebar-collapsed');
       localStorage.setItem(SIDEBAR_KEY, String(collapsed));
       btn.setAttribute('aria-expanded', String(!collapsed));
       btn.setAttribute('title', collapsed ? 'Expand sidebar' : 'Collapse sidebar');
