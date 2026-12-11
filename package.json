@@ -1,0 +1,12 @@
+{
+  "name": "boodoo-starter-html-saas",
+  "version": "1.0.0",
+  "description": "Official Vanilla HTML, CSS & JS starter repository for Boodoo Framework",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "boodoo": "^1.4.0"
+  },
+  "license": "MIT"
+}

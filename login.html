@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign In — BooDoo SaaS</title>
+  <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
+</head>
+<body class="min-vh-100 d-flex align-items-center justify-content-center bg-body p-4">
+  <div class="card p-4 w-100" style="max-width: 420px;">
+    <h1 class="h4 fw-bold mb-1">Sign in to BooDoo SaaS</h1>
+    <p class="text-body-secondary small mb-4">Enter your workspace credentials</p>
+    <form action="./app/index.html" class="d-flex flex-column gap-3">
+      <div>
+        <label for="html-login-email" class="form-label">Work Email</label>
+        <input id="html-login-email" name="email" type="email" class="form-control" value="aarav@acme.io" required>
+      </div>
+      <div>
+        <label for="html-login-password" class="form-label">Password</label>
+        <input id="html-login-password" name="password" type="password" class="form-control" value="password123" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Sign In</button>
+    </form>
+  </div>
+</body>
+</html>

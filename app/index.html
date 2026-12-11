@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — BooDoo SaaS</title>
+  <link rel="stylesheet" href="../node_modules/boodoo/dist/css/boodoo.min.css">
+</head>
+<body class="bg-body">
+  <div class="d-flex min-vh-100">
+    <aside class="sidebar border-end p-3 d-none d-lg-flex flex-column" style="width: 250px; flex-shrink: 0;">
+      <div class="d-flex align-items-center justify-content-between mb-4">
+        <a href="../index.html" class="fw-bold fs-5 text-decoration-none">BooDoo SaaS</a>
+        <span class="badge bg-primary">Pro</span>
+      </div>
+      <nav class="nav flex-column gap-1 flex-grow-1" aria-label="App navigation">
+        <a href="./index.html" class="nav-link active fw-semibold bg-primary text-white rounded px-3 py-2">Dashboard</a>
+        <a href="../pricing.html" class="nav-link text-body rounded px-3 py-2">Pricing</a>
+        <a href="../login.html" class="nav-link text-body rounded px-3 py-2">Sign Out</a>
+      </nav>
+    </aside>
+
+    <div class="flex-grow-1 d-flex flex-column min-w-0">
+      <header class="navbar border-bottom px-4 py-2 d-flex align-items-center justify-content-between">
+        <span class="text-body-secondary small">Workspace: Acme Corp</span>
+        <div class="notification-center" data-boodoo="notification-center">
+          <button type="button" class="btn btn-outline-secondary btn-sm notification-center__trigger">
+            <span>Alerts</span>
+            <span class="badge bg-danger rounded-pill notification-center__badge">2</span>
+          </button>
+          <div class="notification-center__panel position-absolute end-0 mt-2" hidden style="z-index: 1050;">
+            <div class="notification-center__header">
+              <span class="fw-semibold small">Notifications</span>
+              <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none" data-boodoo-mark-all-read>Mark all read</button>
+            </div>
+            <ul class="notification-center__list">
+              <li class="notification-center__item notification-center__item--unread">
+                <div>
+                  <p class="mb-1 small">API usage reached 85% of monthly quota</p>
+                  <span class="text-body-secondary" style="font-size: 0.75rem;">1h ago</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-4">
+        <div class="container-fluid d-flex flex-column gap-4">
+          <h1 class="h3 fw-bold mb-0">Dashboard</h1>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="card p-4 h-100">
+                <h2 class="h5 fw-semibold mb-3">Workspace Quotas</h2>
+                <div class="usage-meter mb-3" data-boodoo="usage-meter" data-boodoo-used="85" data-boodoo-limit="100">
+                  <div class="usage-meter__header">
+                    <span>API Requests</span>
+                    <span>85,000 / 100,000</span>
+                  </div>
+                  <div class="usage-meter__bar"><div class="usage-meter__fill"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="card p-4 h-100">
+                <h2 class="h5 fw-semibold mb-3">Production API Key</h2>
+                <div class="api-key-field" data-boodoo="api-key-field" data-boodoo-value="bd_live_9f8e7d6c5b4a3210">
+                  <label for="html-api-key" class="visually-hidden">API Key</label>
+                  <input id="html-api-key" name="apiKey" type="password" class="api-key-field__input" readonly value="bd_live_9f8e7d6c5b4a3210">
+                  <div class="api-key-field__actions">
+                    <button type="button" class="btn btn-sm btn-outline-secondary" data-boodoo-toggle="visibility">Show</button>
+                    <button type="button" class="btn btn-sm btn-primary" data-boodoo-copy>Copy</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="../node_modules/boodoo/dist/js/boodoo.esm.js"></script>
+</body>
+</html>

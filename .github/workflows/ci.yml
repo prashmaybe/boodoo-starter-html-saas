@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Verify entry files and CDN references
+        run: |
+          test -f index.html
+          test -f node_modules/boodoo/dist/css/boodoo.min.css
+          test -f node_modules/boodoo/dist/js/boodoo.min.js
+          grep -q "boodoo@1.4.0" index.html

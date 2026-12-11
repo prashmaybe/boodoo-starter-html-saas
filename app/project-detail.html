@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Detail — BooDoo SaaS</title>
+  <link rel="stylesheet" href="../node_modules/boodoo/dist/css/boodoo.min.css">
+</head>
+<body class="bg-body">
+  <div class="d-flex min-vh-100">
+    <aside class="sidebar border-end p-3 d-none d-lg-flex flex-column" style="width: 250px; flex-shrink: 0;">
+      <div class="d-flex align-items-center justify-content-between mb-4">
+        <a href="../index.html" class="fw-bold fs-5 text-decoration-none">BooDoo SaaS</a>
+        <span class="badge bg-primary">Pro</span>
+      </div>
+      <nav class="nav flex-column gap-1 flex-grow-1" aria-label="App navigation">
+        <a href="./index.html" class="nav-link rounded px-3 py-2 text-body">Dashboard</a>
+        <a href="./projects.html" class="nav-link rounded px-3 py-2 active fw-semibold bg-primary text-white">Projects</a>
+        <a href="./team.html" class="nav-link rounded px-3 py-2 text-body">Team</a>
+        <a href="./billing.html" class="nav-link rounded px-3 py-2 text-body">Billing</a>
+        <a href="./audit-log.html" class="nav-link rounded px-3 py-2 text-body">Audit Log</a>
+        <a href="./settings-profile.html" class="nav-link rounded px-3 py-2 text-body">Profile Settings</a>
+        <a href="./settings-security.html" class="nav-link rounded px-3 py-2 text-body">Security & API Keys</a>
+        <a href="./settings-notifications.html" class="nav-link rounded px-3 py-2 text-body">Notifications</a>
+      </nav>
+      <div class="pt-3 border-top">
+        <a href="../login.html" class="btn btn-outline-secondary w-100">Sign Out</a>
+      </div>
+    </aside>
+    <div class="flex-grow-1 d-flex flex-column min-w-0">
+      <header class="navbar border-bottom px-4 py-2 d-flex align-items-center justify-content-between">
+        <span class="text-body-secondary small">Workspace: Acme Corp</span>
+        <a href="../index.html" class="btn btn-outline-secondary btn-sm">Public Site</a>
+      </header>
+      <main class="p-4"><div class="container-fluid"><a href="./projects.html" class="small text-decoration-none">← Back to Projects</a><h1 class="h3 fw-bold mt-2 mb-4">Customer Portal v2</h1><div class="card p-4"><div class="usage-meter" data-boodoo="usage-meter" data-boodoo-used="68" data-boodoo-limit="100"><div class="usage-meter__header"><span>Compute Quota</span><span>68%</span></div><div class="usage-meter__bar"><div class="usage-meter__fill"></div></div></div></div></div></main>
+    </div>
+  </div>
+  <script type="module" src="../node_modules/boodoo/dist/js/boodoo.esm.js"></script>
+</body>
+</html>
