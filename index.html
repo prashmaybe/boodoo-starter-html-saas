@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BooDoo SaaS — HTML Starter</title>
   <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
+  <link rel="stylesheet" href="./assets/saas.css">
 </head>
 <body class="bg-body">
   <header class="navbar border-bottom px-4 py-3">
@@ -12,6 +13,8 @@
       <a href="./index.html" class="fw-bold fs-4 text-decoration-none">BooDoo SaaS</a>
       <nav class="d-flex align-items-center gap-3" aria-label="Primary">
         <a href="./pricing.html" class="text-decoration-none text-body">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
+        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
         <a href="./login.html" class="btn btn-outline-primary btn-sm">Sign In</a>
         <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
       </nav>
@@ -31,5 +34,6 @@
   </main>
 
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
+  <script type="module" src="./assets/saas.js"></script>
 </body>
 </html>

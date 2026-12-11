@@ -1,0 +1,184 @@
+/* BooDoo SaaS Starter — Theme & Layout Overrides */
+:root,
+[data-boodoo-theme="light"] {
+  --saas-bg: #f8fafc;
+  --saas-surface: #ffffff;
+  --saas-surface-muted: #f1f5f9;
+  --saas-border: #e2e8f0;
+  --saas-text: #0f172a;
+  --saas-text-muted: #475569;
+  --saas-primary: #6366f1;
+  --saas-primary-hover: #4f46e5;
+  --saas-sidebar-bg: #0f172a;
+  --saas-sidebar-text: #e2e8f0;
+  --saas-sidebar-muted: #94a3b8;
+}
+
+[data-boodoo-theme="dark"] {
+  --saas-bg: #0b1120;
+  --saas-surface: #111827;
+  --saas-surface-muted: #1e293b;
+  --saas-border: #1f2937;
+  --saas-text: #f8fafc;
+  --saas-text-muted: #94a3b8;
+  --saas-primary: #818cf8;
+  --saas-primary-hover: #6366f1;
+  --saas-sidebar-bg: #020617;
+  --saas-sidebar-text: #f8fafc;
+  --saas-sidebar-muted: #94a3b8;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--saas-bg) !important;
+  color: var(--saas-text) !important;
+}
+
+.container, .container-fluid {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  color: var(--saas-text) !important;
+}
+
+.text-body {
+  color: var(--saas-text) !important;
+}
+
+.text-body-secondary {
+  color: var(--saas-text-muted) !important;
+}
+
+.navbar {
+  background-color: var(--saas-surface) !important;
+  border-color: var(--saas-border) !important;
+}
+
+.sidebar {
+  background-color: var(--saas-sidebar-bg) !important;
+  color: var(--saas-sidebar-text) !important;
+  border-color: var(--saas-border) !important;
+}
+
+.sidebar a,
+.sidebar .nav-link {
+  color: var(--saas-sidebar-text) !important;
+}
+
+.sidebar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar .nav-link.active {
+  background-color: var(--saas-primary) !important;
+  color: #ffffff !important;
+}
+
+.card {
+  background-color: var(--saas-surface) !important;
+  color: var(--saas-text) !important;
+  border: 1px solid var(--saas-border) !important;
+  border-radius: 0.75rem;
+  min-height: auto !important;
+  height: auto !important;
+}
+
+.usage-meter__header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  color: var(--saas-text);
+}
+
+.usage-meter__bar {
+  width: 100%;
+  height: 10px;
+  background-color: var(--saas-surface-muted);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.usage-meter__fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--saas-primary), #8b5cf6);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.api-key-field {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.api-key-field__input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--saas-border);
+  border-radius: 0.5rem;
+  background-color: var(--saas-surface-muted);
+  color: var(--saas-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875rem;
+}
+
+.notification-center {
+  position: relative;
+}
+
+.notification-center__panel {
+  width: 320px;
+  background-color: var(--saas-surface);
+  color: var(--saas-text);
+  border: 1px solid var(--saas-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 0.75rem;
+}
+
+.notification-center__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--saas-border);
+  margin-bottom: 0.5rem;
+}
+
+.notification-center__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.notification-center__item {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: var(--saas-surface-muted);
+}
+
+.notification-center__item--unread {
+  border-left: 3px solid var(--saas-primary);
+}
+
+.saas-toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background-color: var(--saas-sidebar-bg);
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 2000;
+}

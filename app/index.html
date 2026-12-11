@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dashboard — BooDoo SaaS</title>
   <link rel="stylesheet" href="../node_modules/boodoo/dist/css/boodoo.min.css">
+  <link rel="stylesheet" href="../assets/saas.css">
 </head>
 <body class="bg-body">
   <div class="d-flex min-vh-100">
@@ -14,16 +15,22 @@
         <span class="badge bg-primary">Pro</span>
       </div>
       <nav class="nav flex-column gap-1 flex-grow-1" aria-label="App navigation">
-        <a href="./index.html" class="nav-link active fw-semibold bg-primary text-white rounded px-3 py-2">Dashboard</a>
-        <a href="../pricing.html" class="nav-link text-body rounded px-3 py-2">Pricing</a>
-        <a href="../login.html" class="nav-link text-body rounded px-3 py-2">Sign Out</a>
+        <a href="./index.html" class="nav-link active fw-semibold rounded px-3 py-2">Dashboard</a>
+        <a href="./projects.html" class="nav-link rounded px-3 py-2">Projects</a>
+        <a href="./team.html" class="nav-link rounded px-3 py-2">Team</a>
+        <a href="./billing.html" class="nav-link rounded px-3 py-2">Billing</a>
+        <a href="./audit-log.html" class="nav-link rounded px-3 py-2">Audit Log</a>
+        <a href="./settings-profile.html" class="nav-link rounded px-3 py-2">Settings</a>
+        <a href="../login.html" class="nav-link rounded px-3 py-2 mt-auto">Sign Out</a>
       </nav>
     </aside>
 
     <div class="flex-grow-1 d-flex flex-column min-w-0">
       <header class="navbar border-bottom px-4 py-2 d-flex align-items-center justify-content-between">
         <span class="text-body-secondary small">Workspace: Acme Corp</span>
-        <div class="notification-center" data-boodoo="notification-center">
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+          <div class="notification-center" data-boodoo="notification-center">
           <button type="button" class="btn btn-outline-secondary btn-sm notification-center__trigger">
             <span>Alerts</span>
             <span class="badge bg-danger rounded-pill notification-center__badge">2</span>
@@ -43,14 +50,25 @@
             </ul>
           </div>
         </div>
+        </div>
       </header>
 
       <main class="p-4">
         <div class="container-fluid d-flex flex-column gap-4">
           <h1 class="h3 fw-bold mb-0">Dashboard</h1>
+          <div class="row g-3">
+            <div class="col-sm-6 col-xl-3"><div class="card p-3"><p class="text-body-secondary small mb-1">Monthly Recurring Revenue</p><div class="d-flex align-items-baseline justify-content-between"><span class="h4 fw-bold mb-0">$24,850</span><span class="badge bg-success">+14.2%</span></div></div></div>
+            <div class="col-sm-6 col-xl-3"><div class="card p-3"><p class="text-body-secondary small mb-1">Active Users</p><div class="d-flex align-items-baseline justify-content-between"><span class="h4 fw-bold mb-0">1,420</span><span class="badge bg-success">+8.1%</span></div></div></div>
+            <div class="col-sm-6 col-xl-3"><div class="card p-3"><p class="text-body-secondary small mb-1">API Requests (30d)</p><div class="d-flex align-items-baseline justify-content-between"><span class="h4 fw-bold mb-0">420,100</span><span class="badge bg-warning text-dark">84% quota</span></div></div></div>
+            <div class="col-sm-6 col-xl-3"><div class="card p-3"><p class="text-body-secondary small mb-1">Net Churn</p><div class="d-flex align-items-baseline justify-content-between"><span class="h4 fw-bold mb-0">0.8%</span><span class="badge bg-primary">-0.3%</span></div></div></div>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-6"><div class="card p-4"><div class="d-flex justify-content-between align-items-center mb-3"><h2 class="h5 fw-semibold mb-0">MRR Growth (6 Months)</h2><span class="badge bg-success">+75% vs Jul</span></div><div data-saas-chart="mrr"></div></div></div>
+            <div class="col-lg-6"><div class="card p-4"><div class="d-flex justify-content-between align-items-center mb-3"><h2 class="h5 fw-semibold mb-0">API Requests (Last 7 Days)</h2><span class="badge bg-primary">420.1k total</span></div><div data-saas-chart="api"></div></div></div>
+          </div>
           <div class="row g-4">
             <div class="col-lg-6">
-              <div class="card p-4 h-100">
+              <div class="card p-4">
                 <h2 class="h5 fw-semibold mb-3">Workspace Quotas</h2>
                 <div class="usage-meter mb-3" data-boodoo="usage-meter" data-boodoo-used="85" data-boodoo-limit="100">
                   <div class="usage-meter__header">
@@ -62,16 +80,16 @@
               </div>
             </div>
             <div class="col-lg-6">
-              <div class="card p-4 h-100">
+              <div class="card p-4">
                 <h2 class="h5 fw-semibold mb-3">Production API Key</h2>
-                <div class="api-key-field" data-boodoo="api-key-field" data-boodoo-value="bd_live_9f8e7d6c5b4a3210">
+                <form class="api-key-field" data-boodoo="api-key-field" data-boodoo-value="bd_live_9f8e7d6c5b4a3210" onsubmit="return false;">
                   <label for="html-api-key" class="visually-hidden">API Key</label>
                   <input id="html-api-key" name="apiKey" type="password" class="api-key-field__input" readonly value="bd_live_9f8e7d6c5b4a3210">
                   <div class="api-key-field__actions">
                     <button type="button" class="btn btn-sm btn-outline-secondary" data-boodoo-toggle="visibility">Show</button>
                     <button type="button" class="btn btn-sm btn-primary" data-boodoo-copy>Copy</button>
                   </div>
-                </div>
+                </form>
               </div>
             </div>
           </div>
@@ -80,5 +98,6 @@
     </div>
   </div>
   <script type="module" src="../node_modules/boodoo/dist/js/boodoo.esm.js"></script>
+  <script type="module" src="../assets/saas.js"></script>
 </body>
 </html>
