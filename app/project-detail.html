@@ -180,14 +180,206 @@
         </div>
       </nav>
       <main class="p-2">
-        <div class="container-fluid"><a href="/app/projects.html" class="small text-decoration-none">← Back to
-            Projects</a>
-          <h1 class="fw-bold">Customer Portal v2</h1>
-          <div class="card p-2">
-            <div class="usage-meter" data-boodoo="usage-meter" data-boodoo-used="68" data-boodoo-limit="100">
-              <div class="usage-meter__header"><span>Compute Quota</span><span>68%</span></div>
-              <div class="usage-meter__bar">
-                <div class="usage-meter__fill"></div>
+        <div class="container-fluid">
+          <div class="mb-1">
+            <a href="/app/projects.html" class="small text-decoration-none">← Back to Projects</a>
+          </div>
+          <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+            <div>
+              <div class="d-flex align-items-center gap-2 mb-1">
+                <h1 class="fw-bold mb-0">Customer Portal v2</h1>
+                <span class="badge bg-success">Active</span>
+              </div>
+              <p class="text-body-secondary small mb-0">Production web application &amp; customer self-service portal
+                &bull; us-east-1</p>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="/app/settings-profile.html" class="btn btn-outline-secondary btn-sm">Settings</a>
+              <button type="button" class="btn btn-primary btn-sm">Deploy</button>
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-6 col-xl-3">
+              <div class="card p-3">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="rounded-2 bg-success-subtle text-success p-2 d-inline-flex align-items-center justify-content-center" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2" /></svg>
+                  </div>
+                  <div>
+                    <span class="text-body-secondary small d-block">Uptime (30d)</span>
+                    <span class="fs-4 fw-bold d-block">99.98%</span>
+                    <span class="text-success small d-block">All regions healthy</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="card p-3">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="rounded-2 bg-primary-subtle text-primary p-2 d-inline-flex align-items-center justify-content-center" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18" /><polyline points="17 6 23 6 23 12" /></svg>
+                  </div>
+                  <div>
+                    <span class="text-body-secondary small d-block">Monthly Requests</span>
+                    <span class="fs-4 fw-bold d-block">1.42M</span>
+                    <span class="text-success small d-block">+12.4% vs last month</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="card p-3">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="rounded-2 bg-info-subtle text-info p-2 d-inline-flex align-items-center justify-content-center" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                  </div>
+                  <div>
+                    <span class="text-body-secondary small d-block">Avg Latency</span>
+                    <span class="fs-4 fw-bold d-block">42 ms</span>
+                    <span class="text-body-secondary small d-block">p95: 89 ms</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-xl-3">
+              <div class="card p-3">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="rounded-2 bg-secondary-subtle text-secondary p-2 d-inline-flex align-items-center justify-content-center" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
+                  </div>
+                  <div>
+                    <span class="text-body-secondary small d-block">Team Members</span>
+                    <span class="fs-4 fw-bold d-block">4</span>
+                    <span class="text-body-secondary small d-block">2 Owners, 2 Developers</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-12 col-lg-8 d-flex flex-column gap-1">
+              <div class="card p-3">
+                <h2 class="fw-semibold mb-1">Resource Quotas</h2>
+                <div class="d-flex flex-column gap-1">
+                  <div class="usage-meter" data-boodoo="usage-meter" data-boodoo-used="68" data-boodoo-limit="100">
+                    <div class="usage-meter__header"><span>Compute Quota</span><span>68%</span></div>
+                    <div class="usage-meter__bar">
+                      <div class="usage-meter__fill"></div>
+                    </div>
+                  </div>
+                  <div class="usage-meter" data-boodoo="usage-meter" data-boodoo-used="42" data-boodoo-limit="100">
+                    <div class="usage-meter__header"><span>Storage (42 GB / 100 GB)</span><span>42%</span></div>
+                    <div class="usage-meter__bar">
+                      <div class="usage-meter__fill"></div>
+                    </div>
+                  </div>
+                  <div class="usage-meter" data-boodoo="usage-meter" data-boodoo-used="62" data-boodoo-limit="100">
+                    <div class="usage-meter__header"><span>Bandwidth (310 GB / 500 GB)</span><span>62%</span></div>
+                    <div class="usage-meter__bar">
+                      <div class="usage-meter__fill"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card p-3">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">Recent Deployments</h2>
+                  <a href="/app/audit-log.html" class="small text-decoration-none">View audit log</a>
+                </div>
+                <div class="table-responsive">
+                  <table class="table align-middle mb-0">
+                    <thead>
+                      <tr>
+                        <th>Release</th>
+                        <th>Environment</th>
+                        <th>Status</th>
+                        <th>Deployed By</th>
+                        <th>Time</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="font-monospace small">v2.14.0 (a9f3c12)</td>
+                        <td><span class="badge bg-primary">Production</span></td>
+                        <td><span class="badge bg-success">Succeeded</span></td>
+                        <td class="small">aarav@acme.io</td>
+                        <td class="text-body-secondary small">Today, 10:18 AM</td>
+                      </tr>
+                      <tr>
+                        <td class="font-monospace small">v2.13.4 (4e8b201)</td>
+                        <td><span class="badge bg-secondary">Staging</span></td>
+                        <td><span class="badge bg-success">Succeeded</span></td>
+                        <td class="small">maya@acme.io</td>
+                        <td class="text-body-secondary small">Yesterday, 6:05 PM</td>
+                      </tr>
+                      <tr>
+                        <td class="font-monospace small">v2.13.3 (1c7d990)</td>
+                        <td><span class="badge bg-primary">Production</span></td>
+                        <td><span class="badge bg-danger">Rolled Back</span></td>
+                        <td class="small">rohan@acme.io</td>
+                        <td class="text-body-secondary small">Dec 09, 2026</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4 d-flex flex-column gap-1">
+              <div class="card p-3">
+                <h2 class="fw-semibold mb-1">Project Details</h2>
+                <dl class="row mb-0 small">
+                  <dt class="col-5 text-body-secondary fw-normal">Environment</dt>
+                  <dd class="col-7 fw-semibold">Production</dd>
+                  <dt class="col-5 text-body-secondary fw-normal">Region</dt>
+                  <dd class="col-7 font-monospace">us-east-1</dd>
+                  <dt class="col-5 text-body-secondary fw-normal">Repository</dt>
+                  <dd class="col-7 font-monospace">acme/customer-portal-v2</dd>
+                  <dt class="col-5 text-body-secondary fw-normal mb-0">Created</dt>
+                  <dd class="col-7 mb-0">Oct 14, 2026</dd>
+                </dl>
+              </div>
+
+              <div class="card p-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h2 class="h6 fw-semibold mb-0">Team Access</h2>
+                  <a href="/app/team.html" class="small text-decoration-none">Manage</a>
+                </div>
+                <div class="d-flex flex-column gap-1">
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-2">
+                      <span class="avatar avatar-sm bg-primary text-white">AS</span>
+                      <div class="d-flex flex-column">
+                        <span class="small fw-semibold">Aarav Sharma</span>
+                        <span class="text-body-secondary small">aarav@acme.io</span>
+                      </div>
+                    </div>
+                    <span class="badge bg-secondary">Owner</span>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-2">
+                      <span class="avatar avatar-sm bg-success text-white">MP</span>
+                      <div class="d-flex flex-column">
+                        <span class="small fw-semibold">Maya Patel</span>
+                        <span class="text-body-secondary small">maya@acme.io</span>
+                      </div>
+                    </div>
+                    <span class="badge bg-primary">Developer</span>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-2">
+                      <span class="avatar avatar-sm bg-warning text-dark">RK</span>
+                      <div class="d-flex flex-column">
+                        <span class="small fw-semibold">Rohan Kapoor</span>
+                        <span class="text-body-secondary small">rohan@acme.io</span>
+                      </div>
+                    </div>
+                    <span class="badge bg-primary">Developer</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
