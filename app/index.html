@@ -12,12 +12,12 @@
 <body class="bg-body">
   <div class="d-flex min-vh-100">
     <aside class="sidebar border-end px-0.5 py-1 d-none d-lg-flex flex-column">
-      <div class="d-flex align-items-center justify-content-between mb-4">
+      <div class="d-flex align-items-center justify-content-between mb-2">
         <a href="../index.html" class="sidebar-brand fw-bold fs-5 text-decoration-none" title="BooDoo SaaS Home">BooDoo
           SaaS</a><span class="badge bg-primary sidebar__badge">Pro</span>
       </div>
       <nav class="sidebar-nav flex-column gap-1 flex-grow-1" aria-label="App navigation">
-        <a href="./index.html"
+        <a href="./app/index.html"
           class="sidebar-link active fw-semibold rounded px-1 py-0.5 d-flex align-items-center gap-1"
           title="Dashboard"><svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2" aria-hidden="true">
@@ -129,7 +129,7 @@
 
       <nav id="mobile-sidebar" class="d-lg-none border-bottom p-3 bg-body" hidden aria-label="Mobile navigation">
         <div class="d-flex flex-column gap-1">
-          <a href="./index.html"
+          <a href="./app/index.html"
             class="sidebar-link active fw-semibold rounded px-1 py-0.5 d-flex align-items-center gap-1"
             title="Dashboard"><svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
               stroke-width="2" aria-hidden="true">
@@ -183,10 +183,10 @@
       </nav>
 
       <main class="p-2">
-        <div class="container-fluid d-flex flex-column gap-4">
+        <div class="container-fluid d-flex flex-column gap-2">
           <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
             <div>
-              <h1 class="h3 fw-bold mb-1">Dashboard</h1>
+              <h1 class="fw-bold mb-1">Dashboard</h1>
               <p class="text-body-secondary small mb-0">Welcome back — here is an overview of your workspace.</p>
             </div>
             <div class="d-flex align-items-center gap-2">
@@ -196,40 +196,40 @@
           </div>
           <div class="row g-3">
             <div class="col-sm-6 col-xl-3">
-              <div class="card p-3">
+              <div class="card p-1">
                 <p class="text-body-secondary small mb-1">Monthly Recurring Revenue</p>
                 <div class="d-flex align-items-baseline justify-content-between"><span
-                    class="h4 fw-bold mb-0">$24,850</span><span class="badge bg-success">+14.2%</span></div>
+                    class="fw-bold mb-0">$24,850</span><span class="badge bg-success">+14.2%</span></div>
               </div>
             </div>
             <div class="col-sm-6 col-xl-3">
-              <div class="card p-3">
+              <div class="card p-1">
                 <p class="text-body-secondary small mb-1">Active Users</p>
                 <div class="d-flex align-items-baseline justify-content-between"><span
-                    class="h4 fw-bold mb-0">1,420</span><span class="badge bg-success">+8.1%</span></div>
+                    class="fw-bold mb-0">1,420</span><span class="badge bg-success">+8.1%</span></div>
               </div>
             </div>
             <div class="col-sm-6 col-xl-3">
-              <div class="card p-3">
+              <div class="card p-1">
                 <p class="text-body-secondary small mb-1">API Requests (30d)</p>
                 <div class="d-flex align-items-baseline justify-content-between"><span
-                    class="h4 fw-bold mb-0">420,100</span><span class="badge bg-warning text-dark">84% quota</span>
+                    class="fw-bold mb-0">420,100</span><span class="badge bg-warning text-dark">84% quota</span>
                 </div>
               </div>
             </div>
             <div class="col-sm-6 col-xl-3">
-              <div class="card p-3">
+              <div class="card p-1">
                 <p class="text-body-secondary small mb-1">Net Churn</p>
                 <div class="d-flex align-items-baseline justify-content-between"><span
-                    class="h4 fw-bold mb-0">0.8%</span><span class="badge bg-primary">-0.3%</span></div>
+                    class="fw-bold mb-0">0.8%</span><span class="badge bg-primary">-0.3%</span></div>
               </div>
             </div>
           </div>
           <div class="row g-4">
             <div class="col-lg-6">
               <div class="card p-2">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                  <h2 class="h5 fw-semibold mb-0">MRR Growth (6 Months)</h2><span class="badge bg-success">+75% vs
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">MRR Growth (6 Months)</h2><span class="badge bg-success">+75% vs
                     Jul</span>
                 </div>
                 <div data-saas-chart="mrr"></div>
@@ -237,8 +237,8 @@
             </div>
             <div class="col-lg-6">
               <div class="card p-2">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                  <h2 class="h5 fw-semibold mb-0">API Requests (Last 7 Days)</h2><span class="badge bg-primary">420.1k
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">API Requests (Last 7 Days)</h2><span class="badge bg-primary">420.1k
                     total</span>
                 </div>
                 <div data-saas-chart="api"></div>
@@ -248,11 +248,11 @@
           <div class="row g-4">
             <div class="col-lg-6">
               <div class="card p-2">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                  <h2 class="h5 fw-semibold mb-0">Workspace Quotas</h2>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">Workspace Quotas</h2>
                   <a href="./billing.html" class="small text-decoration-none">Manage Plan</a>
                 </div>
-                <div class="usage-meter mb-3" data-boodoo="usage-meter" data-boodoo-used="85" data-boodoo-limit="100">
+                <div class="usage-meter mb-2" data-boodoo="usage-meter" data-boodoo-used="85" data-boodoo-limit="100">
                   <div class="usage-meter__header">
                     <span>API Requests</span>
                     <span>85,000 / 100,000</span>
@@ -261,7 +261,7 @@
                     <div class="usage-meter__fill"></div>
                   </div>
                 </div>
-                <div class="usage-meter mb-3" data-boodoo="usage-meter" data-boodoo-used="14.2" data-boodoo-limit="50">
+                <div class="usage-meter mb-2" data-boodoo="usage-meter" data-boodoo-used="14.2" data-boodoo-limit="50">
                   <div class="usage-meter__header">
                     <span>Storage</span>
                     <span>14.2 GB / 50 GB</span>
@@ -283,8 +283,8 @@
             </div>
             <div class="col-lg-6">
               <div class="card p-2 h-100">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                  <h2 class="h5 fw-semibold mb-0">Production API Key</h2>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">Production API Key</h2>
                   <a href="./settings-security.html" class="small text-decoration-none">Security Settings</a>
                 </div>
                 <form class="api-key-field" data-boodoo="api-key-field" data-boodoo-value="bd_live_9f8e7d6c5b4a3210"
@@ -306,8 +306,8 @@
           <div class="row g-4">
             <div class="col-lg-7">
               <div class="card p-2">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                  <h2 class="h5 fw-semibold mb-0">Recent Projects</h2>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">Recent Projects</h2>
                   <a href="./projects.html" class="small text-decoration-none">View all</a>
                 </div>
                 <div class="table-responsive">
@@ -349,8 +349,8 @@
             </div>
             <div class="col-lg-5">
               <div class="card p-2">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                  <h2 class="h5 fw-semibold mb-0">Recent Activity</h2>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h2 class="fw-semibold mb-0">Recent Activity</h2>
                   <a href="./audit-log.html" class="small text-decoration-none">View audit log</a>
                 </div>
                 <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
