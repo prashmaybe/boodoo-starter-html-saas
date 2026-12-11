@@ -65,7 +65,15 @@ export function initApiKeyFields() {
       toggleBtn.addEventListener('click', () => {
         const isHidden = input.type === 'password';
         input.type = isHidden ? 'text' : 'password';
-        toggleBtn.textContent = isHidden ? 'Hide' : 'Show';
+        const label = isHidden ? 'Hide' : 'Show';
+        toggleBtn.setAttribute('aria-label', label);
+        toggleBtn.setAttribute('title', label);
+        const icon = toggleBtn.querySelector('i');
+        if (icon) {
+          icon.className = isHidden ? 'hi-hide' : 'hi-eye';
+        } else {
+          toggleBtn.textContent = label;
+        }
       });
     }
 

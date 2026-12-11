@@ -93,13 +93,13 @@
               </svg><span>Menu</span></button><span class="text-body-secondary small">Workspace: Acme Corp</span></div>
         </div>
         <div class="d-flex align-items-center gap-1">
-          <button type="button" class="btn btn-outline-secondary btn-sm d-inline-flex align-items-center gap-1"
+          <button type="button" class="btn btn-outline-secondary btn-sm d-inline-flex align-items-center gap-0.5"
             data-saas-theme-toggle title="Switch theme"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg><span class="saas-theme-label">Dark Mode</span></button>
           <div class="notification-center" data-boodoo="notification-center">
-            <button type="button" class="btn btn-outline-secondary btn-sm notification-center__trigger">
+            <button type="button" class="btn btn-outline-secondary btn-sm notification-center__trigger gap-0.5">
               <i class="hi-bell1" aria-hidden="true"></i><span>Alerts</span>
               <span class="badge bg-danger rounded-pill notification-center__badge">2</span>
             </button>
@@ -184,16 +184,16 @@
       </nav>
       <main class="p-2">
         <div class="container-fluid">
-          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
             <div>
-              <h1 class="h3 fw-bold mb-1">Billing &amp; Subscription</h1>
+              <h1 class="fw-bold">Billing &amp; Subscription</h1>
               <p class="text-body-secondary small mb-0">Manage your plan, payment method, usage quotas, and invoices.
               </p>
             </div>
             <a href="../pricing.html" class="btn btn-outline-primary btn-sm">Compare Plans</a>
           </div>
 
-          <div class="row g-4 mb-4">
+          <div class="row g-4 mb-2">
             <div class="col-lg-6">
               <div class="card p-3">
                 <div class="d-flex justify-content-between align-items-start mb-1">
@@ -204,7 +204,7 @@
                   </div>
                   <span class="h4 fw-bold mb-0">$49<span class="text-body-secondary small fw-normal">/mo</span></span>
                 </div>
-                <p class="text-body-secondary small mb-3">Includes unlimited projects, 1M monthly API requests, up to 10
+                <p class="text-body-secondary small mb-2">Includes unlimited projects, 1M monthly API requests, up to 10
                   team seats, and audit logs.</p>
                 <div class="d-flex gap-1 mt-auto">
                   <a href="../pricing.html" class="btn btn-primary btn-sm">Upgrade Plan</a>
@@ -215,7 +215,7 @@
             <div class="col-lg-6">
               <div class="card p-3">
                 <h2 class="fw-bold mb-2">Payment Method</h2>
-                <div class="d-flex justify-content-between align-items-center p-2 border rounded mb-1">
+                <div class="d-flex justify-content-between align-items-center p-1 border rounded mb-1">
                   <div>
                     <p class="fw-semibold mb-0">Visa ending in 4242</p>
                     <span class="text-body-secondary small">Expires 08/2028 &bull; Default</span>
@@ -233,18 +233,18 @@
           </div>
 
           <div class="card p-2 mb-2">
-            <div class="d-flex justify-content-between align-items-center mb-1">
+            <div class="d-flex justify-content-between align-items-center">
               <h2 class="h5 fw-bold mb-0">Current Cycle Usage</h2>
               <span class="text-body-secondary small">Resets Jan 01, 2027</span>
             </div>
             <div class="row g-4">
               <div class="col-md-4">
                 <div class="p-1 border rounded">
-                  <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div class="d-flex justify-content-between align-items-center">
                     <span class="fw-semibold small">API Requests</span>
                     <span class="badge bg-warning text-dark">85%</span>
                   </div>
-                  <div class="progress mb-2" style="height: 8px;">
+                  <div class="progress mb-1" style="height: 8px;">
                     <div class="progress-bar bg-warning" role="progressbar" style="width: 85%;" aria-valuenow="85"
                       aria-valuemin="0" aria-valuemax="100"></div>
                   </div>
@@ -253,11 +253,11 @@
               </div>
               <div class="col-md-4">
                 <div class="p-1 border rounded">
-                  <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div class="d-flex justify-content-between align-items-center">
                     <span class="fw-semibold small">Storage</span>
                     <span class="badge bg-primary">42%</span>
                   </div>
-                  <div class="progress mb-2" style="height: 8px;">
+                  <div class="progress mb-1" style="height: 8px;">
                     <div class="progress-bar bg-primary" role="progressbar" style="width: 42%;" aria-valuenow="42"
                       aria-valuemin="0" aria-valuemax="100"></div>
                   </div>
@@ -266,11 +266,11 @@
               </div>
               <div class="col-md-4">
                 <div class="p-1 border rounded">
-                  <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div class="d-flex justify-content-between align-items-center">
                     <span class="fw-semibold small">Team Seats</span>
                     <span class="badge bg-success">40%</span>
                   </div>
-                  <div class="progress mb-2" style="height: 8px;">
+                  <div class="progress mb-1" style="height: 8px;">
                     <div class="progress-bar bg-success" role="progressbar" style="width: 40%;" aria-valuenow="40"
                       aria-valuemin="0" aria-valuemax="100"></div>
                   </div>
@@ -299,28 +299,32 @@
                     <td class="text-body-secondary small">Dec 01, 2026</td>
                     <td class="fw-semibold">$49.00</td>
                     <td><span class="badge bg-success">Paid</span></td>
-                    <td><a href="#invoice-12" class="small text-decoration-none">Download PDF</a></td>
+                    <td><a href="#invoice-12" class="small text-decoration-none"><i
+                          class="hi-download me-0.5"></i>Download PDF</a></td>
                   </tr>
                   <tr>
                     <td class="font-monospace small">INV-2026-011</td>
                     <td class="text-body-secondary small">Nov 01, 2026</td>
                     <td class="fw-semibold">$49.00</td>
                     <td><span class="badge bg-success">Paid</span></td>
-                    <td><a href="#invoice-11" class="small text-decoration-none">Download PDF</a></td>
+                    <td><a href="#invoice-11" class="small text-decoration-none"><i
+                          class="hi-download me-0.5"></i>Download PDF</a></td>
                   </tr>
                   <tr>
                     <td class="font-monospace small">INV-2026-010</td>
                     <td class="text-body-secondary small">Oct 01, 2026</td>
                     <td class="fw-semibold">$49.00</td>
                     <td><span class="badge bg-success">Paid</span></td>
-                    <td><a href="#invoice-10" class="small text-decoration-none">Download PDF</a></td>
+                    <td><a href="#invoice-10" class="small text-decoration-none"><i
+                          class="hi-download me-0.5"></i>Download PDF</a></td>
                   </tr>
                   <tr>
                     <td class="font-monospace small">INV-2026-009</td>
                     <td class="text-body-secondary small">Sep 01, 2026</td>
                     <td class="fw-semibold">$49.00</td>
                     <td><span class="badge bg-success">Paid</span></td>
-                    <td><a href="#invoice-09" class="small text-decoration-none">Download PDF</a></td>
+                    <td><a href="#invoice-09" class="small text-decoration-none"><i
+                          class="hi-download me-0.5"></i>Download PDF</a></td>
                   </tr>
                 </tbody>
               </table>
