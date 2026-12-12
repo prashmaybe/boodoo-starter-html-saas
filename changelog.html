@@ -22,15 +22,128 @@
       </nav>
     </div>
   </header>
-  <main class="container py-5 saas-max-w-lg">
-    <h1 class="display-6 fw-bold mb-4">Changelog</h1>
-    <div class="card p-2 mb-2">
-      <div class="d-flex gap-1 mb-1"><span class="badge bg-primary">v1.4.2</span><span
-          class="text-body-secondary small">Dec 11, 2026</span></div>
-      <h2 class="fw-semibold">SaaS Components &amp; Starter Kits</h2>
-      <p class="text-body-secondary mb-0">Added PricingCard, UsageMeter, ApiKeyField, NotificationCenter, and
-        AvatarGroup.</p>
+  <main class="container py-5">
+    <div class="changelog-header mb-4">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
+        <h1 class="display-6 fw-bold mb-0"><span>Changelog</span></h1>
+        <div class="d-flex align-items-center gap-2">
+          <span class="badge bg-primary rounded-pill px-2 py-1"><span>Latest: v1.4.2</span></span>
+          <a class="btn btn-outline-secondary btn-sm rounded-pill d-inline-flex align-items-center gap-1"
+            href="./pricing.html">
+            <span>View Plans</span>
+          </a>
+        </div>
+      </div>
+      <p class="text-body-secondary mb-0"><span>All notable updates, new SaaS components, and platform improvements
+          for <strong>BooDoo SaaS</strong> are documented here.</span></p>
     </div>
+
+    <ul class="timeline changelog-timeline mt-4">
+      <li class="timeline-item">
+        <div class="timeline-badge timeline-badge-primary">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314z" />
+          </svg>
+        </div>
+        <div class="timeline-content">
+          <div
+            class="timeline-header d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2 pb-2 border-bottom">
+            <div>
+              <h2 class="h4 border-0 mb-0 fw-bold mt-0 d-inline-flex align-items-center gap-2" id="v1-4-2">
+                <span>v1.4.2</span>
+                <span class="badge bg-primary-subtle text-white fs-6"><span>Latest</span></span>
+              </h2>
+            </div>
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="text-body-secondary small"><span>December 11, 2026</span></span>
+            </div>
+          </div>
+          <div class="timeline-body">
+            <h3 class="h6 text-uppercase fw-bold text-primary d-flex align-items-center gap-1 mb-2">
+              <span class="badge bg-primary-subtle text-white"><span>Patch Release</span></span>
+              <span>SaaS Components &amp; Starter Kits</span>
+            </h3>
+            <p class="text-body-secondary"><span>Expanded the BooDoo SaaS starter kit with production-ready
+                billing, team management, and security modules.</span></p>
+            <h4 class="h6 fw-bold text-primary mt-3 mb-2"><span>Added</span></h4>
+            <ul class="mb-2">
+              <li><span>Added <code>PricingCard</code>, <code>UsageMeter</code>, <code>ApiKeyField</code>,
+                  <code>NotificationCenter</code>, and <code>AvatarGroup</code> patterns.</span></li>
+              <li><span>New multi-step onboarding flow and OTP verification screens.</span></li>
+            </ul>
+            <h4 class="h6 fw-bold text-primary mt-3 mb-2"><span>Improved</span></h4>
+            <ul class="mb-0">
+              <li><span>Refined dark mode contrast tokens across dashboard cards and tables.</span></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li class="timeline-item">
+        <div class="timeline-badge timeline-badge-primary">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z" />
+          </svg>
+        </div>
+        <div class="timeline-content">
+          <div
+            class="timeline-header d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2 pb-2 border-bottom">
+            <div>
+              <h2 class="h4 border-0 mb-0 fw-bold mt-0 d-inline-flex align-items-center gap-2" id="v1-4-0">
+                <span>v1.4.0</span>
+              </h2>
+            </div>
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="text-body-secondary small"><span>November 24, 2026</span></span>
+            </div>
+          </div>
+          <div class="timeline-body">
+            <h3 class="h6 text-uppercase fw-bold text-primary d-flex align-items-center gap-1 mb-2">
+              <span class="badge bg-primary-subtle text-white"><span>Minor Release</span></span>
+              <span>Workspace &amp; Audit Log</span>
+            </h3>
+            <p class="text-body-secondary"><span>Introduced workspace-level role permissions, audit logging, and
+                project detail views.</span></p>
+            <h4 class="h6 fw-bold text-primary mt-3 mb-2"><span>Added</span></h4>
+            <ul class="mb-0">
+              <li><span>Audit log table with filtering by actor, action, and timestamp.</span></li>
+              <li><span>Team invitation modal and role assignment controls.</span></li>
+            </ul>
+          </div>
+        </div>
+      </li>
+
+      <li class="timeline-item">
+        <div class="timeline-badge timeline-badge-primary">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z" />
+          </svg>
+        </div>
+        <div class="timeline-content">
+          <div
+            class="timeline-header d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2 pb-2 border-bottom">
+            <div>
+              <h2 class="h4 border-0 mb-0 fw-bold mt-0 d-inline-flex align-items-center gap-2" id="v1-3-0">
+                <span>v1.3.0</span>
+              </h2>
+            </div>
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="text-body-secondary small"><span>October 15, 2026</span></span>
+            </div>
+          </div>
+          <div class="timeline-body">
+            <h3 class="h6 text-uppercase fw-bold text-primary d-flex align-items-center gap-1 mb-2">
+              <span class="badge bg-primary-subtle text-white"><span>Minor Release</span></span>
+              <span>Initial SaaS Starter Foundation</span>
+            </h3>
+            <p class="text-body-secondary mb-0"><span>Launched the core BooDoo SaaS HTML starter with
+                authentication, billing, and settings pages.</span></p>
+          </div>
+        </div>
+      </li>
+    </ul>
   </main>
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
   <script type="module" src="./assets/saas.js"></script>

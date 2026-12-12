@@ -33,17 +33,13 @@
   color-scheme: light;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   min-height: 100vh;
   margin: 0;
   background-color: var(--saas-bg) !important;
   color: var(--saas-text) !important;
-}
-
-.container, .container-fluid {
-  max-width: 100% !important;
-  width: 100% !important;
 }
 
 .flex-grow-1 {
@@ -56,8 +52,18 @@ main {
   width: 100%;
 }
 
-h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
   color: var(--saas-text) !important;
 }
 
@@ -162,7 +168,7 @@ h1, h2, h3, h4, h5, h6,
   border-color: var(--saas-border) !important;
 }
 
-.table > :not(caption) > * > * {
+.table> :not(caption)>*>* {
   background-color: transparent !important;
   color: var(--saas-text) !important;
   border-bottom-color: var(--saas-border) !important;
