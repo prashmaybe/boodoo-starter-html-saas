@@ -6,38 +6,142 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sign In — BooDoo SaaS</title>
   <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/haticons@1.0.1/dist/css/haticons.min.css">
   <link rel="stylesheet" href="./assets/saas.css">
+  <style>
+    .auth-card {
+      width: 100%;
+      max-width: 440px;
+      border-radius: 1rem;
+      border: 1px solid var(--boodoo-border-color, rgba(0, 0, 0, 0.1));
+      background: var(--boodoo-body-bg, #fff);
+      box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.08);
+    }
+
+    .auth-icon-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 0.75rem;
+    }
+
+    .auth-divider {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--boodoo-secondary-color, #6c757d);
+      font-size: 0.85rem;
+    }
+
+    .auth-divider::before,
+    .auth-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--boodoo-border-color, rgba(0, 0, 0, 0.1));
+    }
+  </style>
 </head>
 
-<body class="min-vh-100 d-flex align-items-center justify-content-center bg-body p-4">
-  <div class="card p-2 w-100 saas-max-w-sm">
-    <div class="mb-3">
-      <a href="./index.html" class="fw-bold fs-5 text-decoration-none">BooDoo SaaS</a>
+<body class="bg-body">
+  <header class="navbar border-bottom px-2 py-1">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="./index.html" class="fw-bold fs-4 text-decoration-none">BooDoo SaaS</a>
+      <nav class="d-flex align-items-center gap-1" aria-label="Primary">
+        <a href="./pricing.html" class="text-decoration-none text-body">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
+        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+        <a href="./signup.html" class="btn btn-outline-primary btn-sm">Sign Up</a>
+        <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
+      </nav>
     </div>
-    <h2 class="fw-bold">Sign in to your workspace</h2>
-    <p class="text-body-secondary small mb-4">Enter your workspace credentials to continue</p>
-    <form action="./app/index.html" class="d-flex flex-column gap-1">
-      <div>
-        <label for="html-login-email" class="form-label">Work Email</label>
-        <input id="html-login-email" name="email" type="email" class="form-control" value="aarav@acme.io" required>
+  </header>
+
+  <main class="container py-5 d-flex justify-content-center align-items-center" style="min-height: calc(100vh - 70px);">
+    <div class="auth-card p-3">
+      <div class="text-center mb-2">
+        <span class="auth-icon-badge bg-primary-subtle text-primary mb-3">
+          <i class="hi-log-in fs-4" aria-hidden="true"></i>
+        </span>
+        <h1 class="h4 fw-bold mb-1">Sign in to your workspace</h1>
+        <p class="text-body-secondary small mb-0">Enter your workspace credentials to continue</p>
       </div>
-      <div class="mb-1">
-        <div class="d-flex justify-content-between align-items-center">
-          <label for="html-login-password" class="form-label mb-0">Password</label>
-          <a href="./forgot-password.html" class="small text-decoration-none">Forgot password?</a>
+
+      <div class="d-grid gap-2 mb-3">
+        <a href="./app/index.html"
+          class="btn btn-outline-secondary w-100 d-inline-flex align-items-center justify-content-center gap-2">
+          <i class="hi-globe" aria-hidden="true"></i>
+          <span>Continue with Google</span>
+        </a>
+        <a href="./app/index.html"
+          class="btn btn-outline-secondary w-100 d-inline-flex align-items-center justify-content-center gap-2">
+          <i class="hi-github" aria-hidden="true"></i>
+          <span>Continue with GitHub</span>
+        </a>
+      </div>
+
+      <div class="auth-divider my-3">
+        <span>or sign in with email</span>
+      </div>
+
+      <form action="./app/index.html" class="d-flex flex-column gap-2">
+        <div>
+          <label for="html-login-email" class="form-label small fw-semibold">Work Email</label>
+          <input id="html-login-email" name="email" type="email" class="form-control" value="aarav@acme.io" required>
         </div>
-        <input id="html-login-password" name="password" type="password" class="form-control" value="password123"
-          required>
+
+        <div>
+          <div class="d-flex justify-content-between align-items-center">
+            <label for="html-login-password" class="form-label small fw-semibold mb-0">Password</label>
+            <a href="./forgot-password.html" class="small text-decoration-none">Forgot password?</a>
+          </div>
+          <div class="input-group">
+            <input id="html-login-password" name="password" type="password" class="form-control" value="password123"
+              required>
+            <button type="button" class="btn btn-outline-secondary" id="toggleLoginPassword"
+              aria-label="Toggle password visibility">
+              <i class="hi-eye" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="html-login-remember" name="remember" checked>
+          <label class="form-check-label small text-body-secondary" for="html-login-remember">
+            <span>Keep me signed in for 30 days</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 fw-semibold">Sign In</button>
+      </form>
+
+      <div class="text-center mt-2 pt-2 border-top">
+        <p class="text-body-secondary small mb-0">
+          <span>Don't have an account?</span>
+          <a href="./signup.html" class="text-decoration-none fw-semibold">Sign up</a>
+        </p>
       </div>
-      <button type="submit" class="btn btn-primary w-100">Sign In</button>
-    </form>
-    <p class="text-body-secondary small text-center mt-2 mb-0">
-      <span>Don't have an account?</span>
-      <a href="./signup.html" class="text-decoration-none fw-semibold">Sign up</a>
-    </p>
-  </div>
+    </div>
+  </main>
+
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
   <script type="module" src="./assets/saas.js"></script>
+  <script>
+    const toggleBtn = document.getElementById('toggleLoginPassword');
+    const passInput = document.getElementById('html-login-password');
+    if (toggleBtn && passInput) {
+      toggleBtn.addEventListener('click', () => {
+        const isPassword = passInput.type === 'password';
+        passInput.type = isPassword ? 'text' : 'password';
+        const icon = toggleBtn.querySelector('i');
+        if (icon) {
+          icon.className = isPassword ? 'hi-hide' : 'hi-eye';
+        }
+      });
+    }
+  </script>
 </body>
 
 </html>
