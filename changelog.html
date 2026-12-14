@@ -11,16 +11,22 @@
 </head>
 
 <body class="bg-body">
-  <header class="navbar border-bottom px-2 py-0.5">
-    <div class="container d-flex align-items-center justify-content-between">
-      <a href="./index.html" class="fw-bold fs-2xl text-decoration-none">BooDoo SaaS</a>
-      <nav class="d-flex align-items-center gap-1" aria-label="Primary">
-        <a href="./pricing.html" class="text-decoration-none text-body">Pricing</a>
-        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
-        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
-        <a href="./login.html" class="btn btn-outline-primary btn-sm">Sign In</a>
-        <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
-      </nav>
+  <header class="navbar navbar-expand-lg border-bottom px-1 py-0.5">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+      <a href="./index.html" class="navbar-brand fw-bold fs-2xl text-decoration-none"><span>BooDoo SaaS</span></a>
+      <button class="navbar-toggler" type="button" data-boodoo-toggle="collapse" data-boodoo-target="#saasNavbar"
+        aria-controls="saasNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="saasNavbar">
+        <nav class="navbar-nav ms-auto align-items-lg-center gap-1 pt-2 pt-lg-0" aria-label="Primary">
+          <a href="./pricing.html" class="nav-link"><span>Pricing</span></a>
+          <a href="./changelog.html" class="nav-link active fw-semibold"><span>Changelog</span></a>
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+          <a href="./login.html" class="btn btn-outline-primary btn-sm"><span>Sign In</span></a>
+          <a href="./app/index.html" class="btn btn-primary btn-sm"><span>Dashboard</span></a>
+        </nav>
+      </div>
     </div>
   </header>
   <main class="container py-5">
@@ -138,6 +144,21 @@
       </li>
     </ul>
   </main>
+
+  <footer class="border-top py-1">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-1">
+      <span class="text-body-secondary small">&copy; 2026 BooDoo SaaS. All rights reserved.</span>
+      <div class="d-flex gap-1 small">
+        <a href="./pricing.html" class="text-decoration-none text-body-secondary">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body-secondary">Changelog</a>
+        <a href="./terms.html" class="text-decoration-none text-body-secondary">Terms</a>
+        <a href="./404.html" class="text-decoration-none text-body-secondary">404</a>
+        <a href="./login.html" class="text-decoration-none text-body-secondary">Sign In</a>
+        <a href="./app/index.html" class="text-decoration-none text-body-secondary">Dashboard</a>
+      </div>
+    </div>
+  </footer>
+
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
   <script type="module" src="./assets/saas.js"></script>
 </body>

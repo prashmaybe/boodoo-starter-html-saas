@@ -92,27 +92,10 @@ export function initApiKeyFields() {
 
 export function initNotificationCenters() {
   document.querySelectorAll('[data-boodoo="notification-center"]').forEach((center) => {
-    const trigger = center.querySelector('.notification-center__trigger');
-    const panel = center.querySelector('.notification-center__panel');
-    const badge = center.querySelector('.notification-center__badge');
     const markAll = center.querySelector('[data-boodoo-mark-all-read]');
-
-    if (trigger && panel) {
-      trigger.addEventListener('click', (e) => {
-        e.stopPropagation();
-        panel.hidden = !panel.hidden;
-      });
-      document.addEventListener('click', (e) => {
-        if (!center.contains(e.target)) panel.hidden = true;
-      });
-    }
 
     if (markAll) {
       markAll.addEventListener('click', () => {
-        center.querySelectorAll('.notification-center__item--unread').forEach((item) => {
-          item.classList.remove('notification-center__item--unread');
-        });
-        if (badge) badge.textContent = '0';
         showToast('All notifications marked as read');
       });
     }

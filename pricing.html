@@ -97,16 +97,22 @@
 </head>
 
 <body class="bg-body">
-  <header class="navbar border-bottom px-2 py-0.5">
-    <div class="container d-flex align-items-center justify-content-between">
-      <a href="./index.html" class="fw-bold fs-2xl text-decoration-none">BooDoo SaaS</a>
-      <nav class="d-flex align-items-center gap-1" aria-label="Primary">
-        <a href="./pricing.html" class="text-decoration-none text-body fw-semibold">Pricing</a>
-        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
-        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
-        <a href="./login.html" class="btn btn-outline-primary btn-sm">Sign In</a>
-        <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
-      </nav>
+  <header class="navbar navbar-expand-lg border-bottom px-1 py-0.5">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+      <a href="./index.html" class="navbar-brand fw-bold fs-2xl text-decoration-none"><span>BooDoo SaaS</span></a>
+      <button class="navbar-toggler" type="button" data-boodoo-toggle="collapse" data-boodoo-target="#saasNavbar"
+        aria-controls="saasNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="saasNavbar">
+        <nav class="navbar-nav ms-auto align-items-lg-center gap-1 pt-2 pt-lg-0" aria-label="Primary">
+          <a href="./pricing.html" class="nav-link active fw-semibold"><span>Pricing</span></a>
+          <a href="./changelog.html" class="nav-link"><span>Changelog</span></a>
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+          <a href="./login.html" class="btn btn-outline-primary btn-sm"><span>Sign In</span></a>
+          <a href="./app/index.html" class="btn btn-primary btn-sm"><span>Dashboard</span></a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -136,7 +142,7 @@
       <div class="col-md-4">
         <div class="pricing-card">
           <div class="pricing-card__header">
-            <h2 class="h4 fw-bold mb-1">Starter</h2>
+            <h2 class="fw-bold">Starter</h2>
             <p class="text-body-secondary small mb-0">For solo founders &amp; side projects</p>
           </div>
           <div class="pricing-card__price">
@@ -170,7 +176,7 @@
         <div class="pricing-card pricing-card--popular">
           <span class="badge bg-primary pricing-card__badge">Most Popular</span>
           <div class="pricing-card__header">
-            <h2 class="h4 fw-bold mb-1">Pro</h2>
+            <h2 class="fw-bold">Pro</h2>
             <p class="text-body-secondary small mb-0">For growing teams &amp; production apps</p>
           </div>
           <div class="pricing-card__price">
@@ -203,7 +209,7 @@
       <div class="col-md-4">
         <div class="pricing-card">
           <div class="pricing-card__header">
-            <h2 class="h4 fw-bold mb-1">Enterprise</h2>
+            <h2 class="fw-bold">Enterprise</h2>
             <p class="text-body-secondary small mb-0">For organizations at custom scale</p>
           </div>
           <div class="pricing-card__price">
@@ -347,11 +353,13 @@
   </main>
 
   <footer class="border-top py-1">
-    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-1">
       <span class="text-body-secondary small">&copy; 2026 BooDoo SaaS. All rights reserved.</span>
-      <div class="d-flex gap-3 small">
+      <div class="d-flex gap-1 small">
         <a href="./pricing.html" class="text-decoration-none text-body-secondary">Pricing</a>
         <a href="./changelog.html" class="text-decoration-none text-body-secondary">Changelog</a>
+        <a href="./terms.html" class="text-decoration-none text-body-secondary">Terms</a>
+        <a href="./404.html" class="text-decoration-none text-body-secondary">404</a>
         <a href="./login.html" class="text-decoration-none text-body-secondary">Sign In</a>
         <a href="./app/index.html" class="text-decoration-none text-body-secondary">Dashboard</a>
       </div>

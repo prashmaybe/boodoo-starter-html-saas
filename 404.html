@@ -6,27 +6,126 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>404 Not Found — BooDoo SaaS</title>
   <link rel="stylesheet" href="./node_modules/boodoo/dist/css/boodoo.min.css">
+  <link rel="stylesheet" href="../node_modules/haticons/dist/css/haticons.min.css">
   <link rel="stylesheet" href="./assets/saas.css">
 </head>
 
 <body class="bg-body">
-  <header class="navbar border-bottom px-2 py-0.5">
-    <div class="container d-flex align-items-center justify-content-between">
-      <a href="./index.html" class="fw-bold fs-2xl text-decoration-none">BooDoo SaaS</a>
-      <nav class="d-flex align-items-center gap-1" aria-label="Primary">
-        <a href="./pricing.html" class="text-decoration-none text-body">Pricing</a>
-        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
-        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
-        <a href="./login.html" class="btn btn-outline-primary btn-sm">Sign In</a>
-        <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
-      </nav>
+  <header class="navbar navbar-expand-lg border-bottom px-1 py-0.5">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+      <a href="./index.html" class="navbar-brand fw-bold fs-2xl text-decoration-none"><span>BooDoo SaaS</span></a>
+      <button class="navbar-toggler" type="button" data-boodoo-toggle="collapse" data-boodoo-target="#saasNavbar"
+        aria-controls="saasNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="saasNavbar">
+        <nav class="navbar-nav ms-auto align-items-lg-center gap-1 pt-2 pt-lg-0" aria-label="Primary">
+          <a href="./pricing.html" class="nav-link"><span>Pricing</span></a>
+          <a href="./changelog.html" class="nav-link"><span>Changelog</span></a>
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+          <a href="./login.html" class="btn btn-outline-primary btn-sm"><span>Sign In</span></a>
+          <a href="./app/index.html" class="btn btn-primary btn-sm"><span>Dashboard</span></a>
+        </nav>
+      </div>
     </div>
   </header>
-  <main class="container py-5 text-center">
-    <h1 class="display-4 fw-bold mb-2">404</h1>
-    <p class="text-body-secondary mb-4">The page you are looking for does not exist.</p><a href="./index.html"
-      class="btn btn-primary">Go Home</a>
+  <main class="container py-5">
+    <section class="py-5 text-center mx-auto saas-max-w-md">
+      <span class="badge bg-primary-subtle text-primary rounded-pill px-2 py-1 mb-3">
+        <i class="hi-alert-circle me-0.5" aria-hidden="true"></i><span>Error 404</span>
+      </span>
+      <h1 class="display-1 fw-bold mb-2">404</h1>
+      <h2 class="h4 fw-semibold mb-2">Page not found</h2>
+      <p class="text-body-secondary mb-4">
+        Sorry, we couldn&rsquo;t find the page you&rsquo;re looking for. It may have been moved, renamed, or deleted.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+        <a href="./index.html" class="btn btn-primary d-inline-flex align-items-center gap-1">
+          <i class="hi-home" aria-hidden="true"></i><span>Back to Home</span>
+        </a>
+        <a href="./app/index.html" class="btn btn-outline-secondary d-inline-flex align-items-center gap-1">
+          <i class="hi-plangrid" aria-hidden="true"></i><span>Go to Dashboard</span>
+        </a>
+      </div>
+
+      <div class="card p-3 text-start">
+        <p class="fw-semibold small text-body-secondary text-uppercase mb-2">Popular pages</p>
+        <div class="row g-2">
+          <div class="col-sm-6">
+            <a href="./pricing.html"
+              class="d-flex align-items-center justify-content-between gap-2 text-decoration-none text-body border rounded p-2">
+              <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-primary-subtle text-primary p-1"><i class="hi-credit-card"
+                    aria-hidden="true"></i></span>
+                <div>
+                  <p class="fw-semibold small mb-0">Pricing &amp; Plans</p>
+                  <span class="text-body-secondary saas-meta">Compare tiers &amp; quotas</span>
+                </div>
+              </div>
+              <i class="hi-arrow-right text-body-secondary small" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-sm-6">
+            <a href="./changelog.html"
+              class="d-flex align-items-center justify-content-between gap-2 text-decoration-none text-body border rounded p-2">
+              <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-primary-subtle text-primary p-1"><i class="hi-history"
+                    aria-hidden="true"></i></span>
+                <div>
+                  <p class="fw-semibold small mb-0">Changelog</p>
+                  <span class="text-body-secondary saas-meta">Latest product updates</span>
+                </div>
+              </div>
+              <i class="hi-arrow-right text-body-secondary small" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-sm-6">
+            <a href="./login.html"
+              class="d-flex align-items-center justify-content-between gap-2 text-decoration-none text-body border rounded p-2">
+              <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-primary-subtle text-primary p-1"><i class="hi-login"
+                    aria-hidden="true"></i></span>
+                <div>
+                  <p class="fw-semibold small mb-0">Sign In</p>
+                  <span class="text-body-secondary saas-meta">Access your workspace</span>
+                </div>
+              </div>
+              <i class="hi-arrow-right text-body-secondary small" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="col-sm-6">
+            <a href="./signup.html"
+              class="d-flex align-items-center justify-content-between gap-2 text-decoration-none text-body border rounded p-2">
+              <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-primary-subtle text-primary p-1"><i class="hi-user-plus"
+                    aria-hidden="true"></i></span>
+                <div>
+                  <p class="fw-semibold small mb-0">Create Account</p>
+                  <span class="text-body-secondary saas-meta">Start your free trial</span>
+                </div>
+              </div>
+              <i class="hi-arrow-right text-body-secondary small" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="border-top py-1">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-1">
+      <span class="text-body-secondary small">&copy; 2026 BooDoo SaaS. All rights reserved.</span>
+      <div class="d-flex gap-1 small">
+        <a href="./pricing.html" class="text-decoration-none text-body-secondary">Pricing</a>
+        <a href="./changelog.html" class="text-decoration-none text-body-secondary">Changelog</a>
+        <a href="./terms.html" class="text-decoration-none text-body-secondary">Terms</a>
+        <a href="./404.html" class="text-decoration-none text-body-secondary">404</a>
+        <a href="./login.html" class="text-decoration-none text-body-secondary">Sign In</a>
+        <a href="./app/index.html" class="text-decoration-none text-body-secondary">Dashboard</a>
+      </div>
+    </div>
+  </footer>
+
   <script type="module" src="./node_modules/boodoo/dist/js/boodoo.esm.js"></script>
   <script type="module" src="./assets/saas.js"></script>
 </body>
