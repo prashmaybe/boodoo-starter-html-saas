@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "boodoo": "^1.4.2",
-    "haticons": "^1.0.2"
+    "haticons": "^1.0.3"
   },
   "license": "MIT"
 }

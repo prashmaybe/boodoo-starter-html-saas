@@ -10,16 +10,22 @@
 </head>
 
 <body class="bg-body">
-  <header class="navbar border-bottom px-2 py-1">
-    <div class="container d-flex align-items-center justify-content-between">
-      <a href="./index.html" class="fw-bold fs-2xl text-decoration-none">BooDoo SaaS</a>
-      <nav class="d-flex align-items-center gap-1" aria-label="Primary">
-        <a href="./pricing.html" class="text-decoration-none text-body">Pricing</a>
-        <a href="./changelog.html" class="text-decoration-none text-body">Changelog</a>
-        <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
-        <a href="./login.html" class="btn btn-outline-primary btn-sm">Sign In</a>
-        <a href="./app/index.html" class="btn btn-primary btn-sm">Dashboard</a>
-      </nav>
+  <header class="navbar navbar-expand-lg border-bottom px-1 py-0.5">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between">
+      <a href="./index.html" class="navbar-brand fw-bold fs-2xl text-decoration-none"><span>BooDoo SaaS</span></a>
+      <button class="navbar-toggler" type="button" data-boodoo-toggle="collapse" data-boodoo-target="#saasNavbar"
+        aria-controls="saasNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="saasNavbar">
+        <nav class="navbar-nav ms-auto align-items-lg-center gap-1 pt-2 pt-lg-0" aria-label="Primary">
+          <a href="./pricing.html" class="nav-link"><span>Pricing</span></a>
+          <a href="./changelog.html" class="nav-link"><span>Changelog</span></a>
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-saas-theme-toggle>Dark Mode</button>
+          <a href="./login.html" class="btn btn-outline-primary btn-sm"><span>Sign In</span></a>
+          <a href="./app/index.html" class="btn btn-primary btn-sm"><span>Dashboard</span></a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -54,22 +60,40 @@
         </div>
       </div>
 
-      <div class="row g-3 justify-content-center text-center border-top border-bottom py-4 mt-5">
-        <div class="col-6 col-md-3">
-          <div class="h4 fw-bold mb-0"><span>99.99%</span></div>
-          <p class="text-body-secondary small mb-0"><span>Uptime SLA</span></p>
-        </div>
-        <div class="col-6 col-md-3">
-          <div class="h4 fw-bold mb-0"><span>&lt; 50ms</span></div>
-          <p class="text-body-secondary small mb-0"><span>Global Edge Latency</span></p>
-        </div>
-        <div class="col-6 col-md-3">
-          <div class="h4 fw-bold mb-0"><span>18 Pages</span></div>
-          <p class="text-body-secondary small mb-0"><span>Production-Ready</span></p>
-        </div>
-        <div class="col-6 col-md-3">
-          <div class="h4 fw-bold mb-0"><span>0 KB</span></div>
-          <p class="text-body-secondary small mb-0"><span>Build Overhead</span></p>
+      <div class="bg-body-tertiary border rounded-4 p-4 mt-5">
+        <div class="row g-4 text-center align-items-center">
+          <div class="col-6 col-md-3 border-md-end">
+            <div class="d-inline-flex align-items-center gap-1 text-primary small fw-semibold text-uppercase mb-1">
+              <i class="hi-shield-check" aria-hidden="true"></i>
+              <span>Reliability</span>
+            </div>
+            <div class="display-6 fw-bold mb-1"><span>99.99%</span></div>
+            <p class="text-body-secondary small mb-0"><span>Uptime SLA</span></p>
+          </div>
+          <div class="col-6 col-md-3 border-md-end">
+            <div class="d-inline-flex align-items-center gap-1 text-success small fw-semibold text-uppercase mb-1">
+              <i class="hi-zap" aria-hidden="true"></i>
+              <span>Speed</span>
+            </div>
+            <div class="display-6 fw-bold mb-1"><span>&lt; 50ms</span></div>
+            <p class="text-body-secondary small mb-0"><span>Global Edge Latency</span></p>
+          </div>
+          <div class="col-6 col-md-3 border-md-end">
+            <div class="d-inline-flex align-items-center gap-1 text-info small fw-semibold text-uppercase mb-1">
+              <i class="hi-layers" aria-hidden="true"></i>
+              <span>Templates</span>
+            </div>
+            <div class="display-6 fw-bold mb-1"><span>18 Pages</span></div>
+            <p class="text-body-secondary small mb-0"><span>Production-Ready</span></p>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="d-inline-flex align-items-center gap-1 text-warning small fw-semibold text-uppercase mb-1">
+              <i class="hi-feather" aria-hidden="true"></i>
+              <span>Footprint</span>
+            </div>
+            <div class="display-6 fw-bold mb-1"><span>0 KB</span></div>
+            <p class="text-body-secondary small mb-0"><span>Build Overhead</span></p>
+          </div>
         </div>
       </div>
     </section>
@@ -85,7 +109,8 @@
           </div>
         </div>
         <div class="col-md-6">
-          <span class="badge bg-primary-subtle text-primary mb-2"><span>Observability &amp; Quotas</span></span>
+          <span class="badge bg-primary-subtle text-primary mb-2"><span>Observability &amp;
+              Quotas</span></span>
           <h2 class="fw-bold mb-3"><span>Real-time usage meters &amp; API key control</span></h2>
           <p class="text-body-secondary mb-3">
             <span>Monitor API requests, storage consumption, and active seats with clean progress indicators. Rotate
