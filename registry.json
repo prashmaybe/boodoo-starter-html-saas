@@ -1,0 +1,32 @@
+{
+    "name":  "boodoo-starter-html-saas",
+    "version":  "1.0.0",
+    "description":  "Zero-dependency HTML/CSS SaaS starter template built with the Boodoo Framework.",
+    "layer":  "multi-page-template",
+    "stacks":  [
+                   "html"
+               ],
+    "repository":  "https://github.com/prashmaybe/boodoo-starter-html-saas",
+    "boodooVersion":  "\u003e=1.0.0",
+    "license":  "MIT",
+    "keywords":  [
+                     "starter",
+                     "html",
+                     "saas",
+                     "template"
+                 ],
+    "dependencies":  {
+
+                     },
+    "files":  [
+                  {
+                      "path":  "index.html",
+                      "stack":  "html"
+                  }
+              ],
+    "author":  {
+                   "name":  "Boodoo Framework",
+                   "github":  "prashmaybe",
+                   "url":  "https://github.com/prashmaybe"
+               }
+}
