@@ -21,4 +21,4 @@ jobs:
           test -f index.html
           test -f node_modules/boodoo/dist/css/boodoo.min.css
           test -f node_modules/boodoo/dist/js/boodoo.min.js
-          grep -q "boodoo@1.4.5" index.html
+          grep -q "boodoo@1.4.6" index.html

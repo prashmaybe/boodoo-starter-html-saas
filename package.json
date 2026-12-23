@@ -6,7 +6,7 @@
     "start": "npx serve ."
   },
   "dependencies": {
-    "boodoo": "^1.4.5",
+    "boodoo": "^1.4.6",
     "haticons": "^1.0.4"
   },
   "license": "MIT"
